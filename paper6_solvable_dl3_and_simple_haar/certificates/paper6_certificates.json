@@ -1,0 +1,117 @@
+{
+  "paper": "Paper VI: Universal Solvable Derived-Length <= 3 and Finite Simple Quotient Cubic Haar Graphs",
+  "status": "PASS",
+  "section1_metabelian": {
+    "W_C5_nonzero_mod5_pairs": 45,
+    "cyclic_word_spans": {
+      "W_12_orb012": 5,
+      "W_13_orb013": 6
+    },
+    "W_M2_z_supp_size": 9,
+    "W_M2_zero_pairs": [
+      22,
+      6
+    ],
+    "HNF_index_1_200_sole_case6_C3sq": 1
+  },
+  "section2_dihedral_dicyclic_simple": {
+    "U_Dinf_span": 3,
+    "Dic_inf_both_orbits_max_dk_le_3": true,
+    "simple_lt1000_orbits_verified": {
+      "A_6": [
+        38160,
+        23
+      ],
+      "PSL_2_8": [
+        107352,
+        32
+      ],
+      "PSL_2_11": [
+        167640,
+        63
+      ]
+    },
+    "F3_5_rtimes_A5_iterated_cycle": 64
+  },
+  "section3_odd_abelianization_dl3": {
+    "frozen_m2_wits": [
+      80,
+      35
+    ],
+    "t32d_pure_x_polys": 28,
+    "p3_class_ge_4_wits": 9,
+    "boff_mod2_orders": [
+      3,
+      7
+    ],
+    "E2_z2_eq_verified": 7,
+    "C3_3_rtimes_A4_cycle": 64
+  },
+  "section4_even_ab_frobenius_cutwidth": {
+    "t8_plus_mod4_zero": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "base_s3_z2_0_collisions": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "max_same_dir_D12_det": 7,
+    "purex7_bad_primes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      19
+    ],
+    "purex7_composite_pe": [
+      [
+        11,
+        20
+      ],
+      [
+        11,
+        30
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        19,
+        36
+      ]
+    ],
+    "finite_even_e_ge8_19_groups_covered": 19,
+    "cutwidth_D_infty": {
+      "Theta_4": 0,
+      "Theta_6": 0,
+      "Theta_8": 0,
+      "Theta_10": 0,
+      "Theta_12": 0
+    },
+    "cutwidth_C3_rtimes_Z": {
+      "Theta_4": 0,
+      "Theta_6": 0,
+      "Theta_8": 0,
+      "Theta_10": 0,
+      "Theta_12": 0
+    },
+    "F3_6_rtimes_F42_order_30618_cycle": 128
+  }
+}

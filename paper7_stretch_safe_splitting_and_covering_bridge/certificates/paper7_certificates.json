@@ -1,0 +1,132 @@
+{
+  "paper": "Paper VII: Safe 2+2 Splitting Obstructions, Minimal-Counterexample Covering Bridge, and Bitmask Multi-Step Stretch Bounds",
+  "status": "PASS",
+  "section1_safe_splitting": {
+    "four_vertex_iso_classes": [
+      11,
+      3,
+      8
+    ],
+    "G1": {
+      "n": 2909,
+      "E3": 1,
+      "tarjan_3conn": true,
+      "splits_C8": 3
+    },
+    "G2": {
+      "n": 20462,
+      "bipartite": true,
+      "E3": 2,
+      "H62_3conn": true,
+      "splits_typeC_C16": 6
+    }
+  },
+  "section2_covering_bridge": {
+    "D_T_lifted_cycle_intervals": 37,
+    "girth_V3_density_ladder": {
+      "5": "8/11",
+      "6": "20/27",
+      "7": "3/4",
+      "10": "36/47"
+    },
+    "bipartite_1clique_sum_H1_excess": 1,
+    "B19_minus_e_plus_3conn_k4_C32": true
+  },
+  "section3_stretch": {
+    "equiv_self_test": [
+      344,
+      83,
+      15
+    ],
+    "Global_Gen_m2_M11_exact": {
+      "vc": 26,
+      "cross_pm": 6,
+      "same_pm": 29
+    },
+    "Global_Bip_m3_M13_exact": {
+      "vc": 20,
+      "cross_pm": 22,
+      "same_pm": 10
+    },
+    "high_horizon_stage14_census": {
+      "Global_Gen_m2_M15": {
+        "bound": "max S(K) >= 16 (non-3-conn >= 18)",
+        "vc": 52,
+        "C1_C1": 27,
+        "C1_SAME": 1688,
+        "leg1_ge20": [
+          2490,
+          728,
+          1618,
+          144
+        ],
+        "cross_pm": 11157,
+        "same_pm": [
+          21606,
+          16263,
+          5337,
+          6
+        ]
+      },
+      "Global_Bip_m3_M19": {
+        "bound": "max S(K) >= 21 (non-3-conn >= 23)",
+        "vc": 44,
+        "C1_C1": 92,
+        "C1_SAME": 6506,
+        "leg1_ge20": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm": 12210,
+        "same_pm": [
+          21724,
+          20750,
+          974,
+          0
+        ]
+      },
+      "Gen_m13_M18": {
+        "bound": "H^+ 3-conn >= 19 (uncond bridgeless min S=12 => >= 18)",
+        "vc": 12,
+        "C1_C1": 0,
+        "C1_SAME": 78,
+        "leg1_ge20": [
+          89,
+          82,
+          7,
+          0
+        ],
+        "cross_pm": 0,
+        "same_pm": [
+          11141,
+          10203,
+          938,
+          0
+        ]
+      },
+      "Bip_m13_M21": {
+        "bound": "uncond bridgeless bip min S=13 => >= 23",
+        "vc": 15,
+        "C1_C1": 0,
+        "C1_SAME": 3702,
+        "leg1_ge20": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm": 610,
+        "same_pm": [
+          18322,
+          18242,
+          80,
+          0
+        ]
+      }
+    },
+    "garcia_stretch_unconditional_general_minS_le": 8,
+    "garcia_stretch_unconditional_bipartite_minS_le": 13
+  }
+}

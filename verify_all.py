@@ -21,6 +21,8 @@ VERIFIERS = [
     ("Paper III (Semidirect C3-Extensions & Gadget Bounds)", ROOT / "paper3_semidirect_and_gadgets" / "verify_paper3.py"),
     ("Paper IV (Semidirect C2/C4, Klein Bottle & Defect Gap)", ROOT / "paper4_semidirect_c2_c4_and_gadget_gap" / "verify_paper4.py"),
     ("Paper V (Theta Lifting Class<=9, Semidirect C6 & Gadget Stretch)", ROOT / "paper5_theta_lifting_c6_and_gadget_stretch" / "verify_paper5.py"),
+    ("Paper VI (Universal Solvable DL<=3 & Simple Haar Graphs)", ROOT / "paper6_solvable_dl3_and_simple_haar" / "verify_paper6.py"),
+    ("Paper VII (Multi-Step DEAD_V Stretch, Safe 2+2 Splitting & Covering Bridge)", ROOT / "paper7_stretch_safe_splitting_and_covering_bridge" / "verify_paper7.py"),
 ]
 
 

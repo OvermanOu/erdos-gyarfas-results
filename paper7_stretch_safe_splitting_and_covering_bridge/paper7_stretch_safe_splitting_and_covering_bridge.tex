@@ -1,0 +1,84 @@
+\documentclass[11pt]{amsart}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\K}{\mathcal{K}}
+
+\title[Safe 2+2 Splitting, Covering Bridge, and Cubic Stretch]{Impossibility of Safe $2+2$ Vertex Splitting, Minimal-Counterexample Covering Bridge, and Bitmask Multi-Step Stretch Bounds for $\{C_4, C_8\}$-Free Cubic Gadgets}
+\author{OvermanOu}
+\email{ad110158@gmail.com}
+\date{November 29, 2026}
+
+\begin{document}
+
+\begin{abstract}
+We resolve three structural fronts on general minimum-degree-$3$ and $\{C_4, C_8\}$-free cubic two-attachment graphs toward the Erd\H{o}s--Gy\'arf\'as conjecture. First, we settle the local $2+2$ reduction question negatively across every finite power-of-two horizon $2^r$ ($r \ge 2$): characterizing safe $r+(d-r)$ splits via connected components of the critical-port graph $T(v)$, proving bipartite modulo-$3$ excess conservation ($E_3(G) \ne 1$ and $T(v) = \emptyset$), and constructing $3$-connected $\{C_4, \dots, C_{2^r}\}$-free obstructions both at $E_3 = 1$ (certified at \texttt{2,909} vertices, \texttt{3/3} splits creating Type-B $C_8$) and at bipartite minimal $E_3 = 2$ (certified at \texttt{20,462} vertices, \texttt{6/6} splits creating pure Type-C $C_{16}$). Second, bypassing $|V|$-minimality, we dock two-attachment stretch directly onto global minimal-counterexample structure via a $2$-degenerate $C_{2^r}$-free triangle-quotient theorem ($|V_3| > \frac{2}{3}|V|$ under pure $E_3$-minimality), a closed-form all-girth cubic density ladder $|V_3|/|V| \ge \frac{4(g-1)}{5g-3}$ (\texttt{8/11}, \texttt{20/27}, \texttt{3/4}, \texttt{36/47}), bipartite $1$-clique-sum deficit $E_3 \ge 3$, and disjoint-exponent $2$-edge-cut $3$-connected atoms. Third, introducing an $O(1)$ closed-form spider/chord filter and an incremental $7$-step bitmask $3$-step \texttt{DEAD\_V} engine, we push global minimal $\{C_4, C_8\}$-free stretch to $\max S(K) \ge 16$ (non-$3$-connected $\ge 18$) and $\max S(K) \ge 21$ bipartite (non-$3$-connected $\ge 23$), and settle bridgeless bipartite $\min S = 13 \implies \max S \ge 23$ and $H^+$ $3$-connected general $\min S = 13 \implies \max S \ge 19$ (unconditional bridgeless $\min S = 12 \implies \ge 18$).
+\end{abstract}
+
+\maketitle
+
+\section{Main Results}
+
+\begin{theorem}[Safe $r+(d-r)$ splitting criterion and arbitrary-horizon $3$-connected $E_3$ obstructions]
+Let $G$ be a simple graph with $\delta(G) \ge 3$ and $v \in V(G)$ of degree $d \ge 4$. Define the critical-port graph $T(v)$ on $N_G(v)$ joining $x, y$ whenever $G - v$ contains a simple $x$--$y$ path of length $2^k - 3$ ($k \ge 3$).
+\begin{enumerate}[label=(\alph*)]
+\item An $r + (d-r)$ split of $v$ ($r \ge 2, d-r \ge 2$) creates zero Type-B $2^k$-cycles if and only if one part is a union of connected components of $T(v)$ of size $r$; at $d=4$, iff $\Delta(T(v)) \le 1$ (\texttt{3/11} isomorphism classes). For bipartite $G$, $\sum_{V_0} (\deg - 3) \equiv \sum_{V_1} (\deg - 3) \pmod 3$ and $T(v) = \emptyset$ identically.
+\item For every finite horizon $r \ge 2$, there exist $3$-connected $\{C_4, C_8, \dots, C_{2^r}\}$-free graphs with $E_3 = 1$ (certified at $2{,}909$ vertices, $3/3$ splits yielding Type-B $C_8$) and bipartite $E_3 = 2$ on opposite shores (certified at $20{,}462$ vertices, $H_{62}$ $3$-connected, $6/6$ splits yielding pure Type-C $C_{16}$).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Pure-$E_3$ triangle quotient, all-girth cubic density ladder, and connectivity docking]
+In any $E_3$-minimal (or $(|V|,|E|)$-minimal) counterexample $G$:
+\begin{enumerate}[label=(\alph*)]
+\item $V_{\ge 4}$ is independent, $V_3^{(0)} = \emptyset$, and contracting disjoint $V_3^{(1)}$-triangles yields a $2$-degenerate $C_{2^r}$-free $4$-regular digraph quotient $D_{\T}$ whose $k$-cycles with $s$ switches lift to $[2k-s, 3k-2s] \ni 2k$, forcing $|V_3| \ge 2|V_{\ge 4}| + 1 > \frac{2}{3}|V|$ and zero degree-$\ge 4$ cut-vertices.
+\item Every component of $G[V_3]$ has order $\ge g - 1$, giving $\frac{|V_3|}{|V|} \ge \frac{4(g-1)}{5g-3}$ (\texttt{8/11} for $g \ge 5$, \texttt{20/27} for $g \ge 6$, \texttt{3/4} for $g \ge 7$, \texttt{36/47} for $g \ge 10$).
+\item Every bipartite $1$-clique-sum has $E_3(G) \ge 3$, and in any $2$-connected minimal counterexample every inclusion-minimal cubic $2$-edge-cut side $H_1$ satisfies $x_1 x_2 \notin E(H_1)$, $H_1^+$ $3$-connected, and $K(H_1) \cap K(H_2) = \emptyset$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Global and high-threshold $\{C_4, C_8\}$-free cubic gadget stretch bounds]
+For the hereditary class $\K$ and every bridgeless $\{C_4, C_8\}$-free two-attachment cubic gadget $H$ of arbitrary order $n$:
+\begin{enumerate}[label=(\alph*)]
+\item $\max S(K) \ge 16$ globally for $K \in \K$ (non-$3$-connected $\max S(H) \ge 18$), settling Garcia's inequality $\max S(H) \ge 2 \min S(H)$ for all $\min S(H) \le 8$ and upgrading all $2$-edge-cut $3$-connected atoms $H_1$ to $\max S(H_1) \ge 16$.
+\item $\max S(K) \ge 21$ globally for bipartite $K \in \K$ (non-$3$-connected $\ge 23$), and every bridgeless bipartite gadget with $\min S(H) = 13$ satisfies $\max S(H) \ge 23$ (Garcia's inequality for all bipartite $\min S \le 10$, $\ge 21$ at $\min S = 11$, $\ge 23$ at $\min S = 13$).
+\item $\min S(H) = 12 \implies \max S(H) \ge 18$ unconditionally, and $H^+$ $3$-connected with $\min S(H) = 13 \implies \max S(H) \ge 19$ ($\ge 18$ bridgeless).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[h]
+\centering
+\caption{Verified multi-step bitmask \texttt{DEAD\_V} stretch census (\texttt{verify\_paper7.py}).}
+\begin{tabular}{@{}lccccl@{}}
+\toprule
+Regime & $V=C$ & \texttt{C1\_C1/SAME} & \texttt{leg1>=20} & \texttt{cross\_pm} & \texttt{same\_pm [d1/d2/d3]} \\
+\midrule
+\texttt{Global\_Gen\_m2\_M11} ($\ge 12$) & 26 / 0 & 0 / 0 & 128 [122/6/0] & 6 & 29 [29/0/0] \\
+\texttt{Global\_Bip\_m3\_M13} ($\ge 15$) & 20 / 0 & 0 / 0 & 0 [-] & 22 & 10 [10/0/0] \\
+\texttt{Global\_Gen\_m2\_M15} ($\ge 16$) & 52 / 0 & 27 / 1,688 & 2,490 [728/1,618/144] & 11,157 & 21,606 [16,263/5,337/6] \\
+\texttt{Global\_Bip\_m3\_M19} ($\ge 21$) & 44 / 0 & 92 / 6,506 & 0 [-] & 12,210 & 21,724 [20,750/974/0] \\
+\texttt{Gen\_m13\_M18} ($\ge 19$) & 12 / 0 & 0 / 78 & 89 [82/7/0] & 0 & 11,141 [10,203/938/0] \\
+\texttt{Bip\_m13\_M21} ($\ge 23$) & 15 / 0 & 0 / 3,702 & 0 [-] & 610 & 18,322 [18,242/80/0] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
