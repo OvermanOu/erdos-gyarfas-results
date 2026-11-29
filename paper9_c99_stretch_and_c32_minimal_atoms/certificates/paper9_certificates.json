@@ -1,0 +1,344 @@
+{
+  "paper": "Paper IX: Zero-Overflow C99/OpenMP Stretch Engine, Unconditional min S <= 13 Bipartite Bounds, and {C_4, C_8, C_{16}, C_{32}}-Free Atom Order Bounds",
+  "status": "PASS",
+  "part1_spider_and_vc_parity": {
+    "spider_parity": {
+      "c8": [
+        344,
+        83
+      ],
+      "c16": [
+        344,
+        83
+      ],
+      "c32": [
+        344,
+        83
+      ]
+    },
+    "vc_small_exact": {
+      "Gen_m2_M15_c8": 52,
+      "Bip_m3_M19_c8": 44,
+      "Gen_m2_M10_c32": 18,
+      "Bip_m3_M13_c32": 17
+    }
+  },
+  "part2_c99_census_and_order_bounds": {
+    "c99_zero_overflow_census": {
+      "Gen_m2_M17": {
+        "min_s": 2,
+        "M_lim": 17,
+        "bipartite": false,
+        "forb": [
+          4,
+          8
+        ],
+        "depth": 4,
+        "bound": "max S(K) >= 18 (non-3-conn >= 20, Garcia min S <= 9, uncond min S=13 => >= 20 with Gen_m13_M19)",
+        "vc_pairs": 68,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 2534,
+        "c1s_tot": 54783,
+        "cross_leg1_chk": 6810,
+        "cross_leg1_d": [
+          923,
+          3079,
+          2724,
+          84
+        ],
+        "cross_pm_surv": 60108,
+        "cross_d": [
+          55235,
+          4863,
+          10,
+          0
+        ],
+        "same_pm_surv": 112478,
+        "same_d": [
+          68019,
+          41706,
+          2753,
+          0
+        ]
+      },
+      "Gen_m13_M19": {
+        "min_s": 13,
+        "M_lim": 19,
+        "bipartite": false,
+        "forb": [
+          4,
+          8
+        ],
+        "depth": 4,
+        "bound": "H^+ 3-conn >= 20 (bridgeless >= 20 combined with Gen_m2_M17)",
+        "vc_pairs": 16,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 0,
+        "c1s_tot": 2722,
+        "cross_leg1_chk": 380,
+        "cross_leg1_d": [
+          280,
+          100,
+          0,
+          0
+        ],
+        "cross_pm_surv": 50,
+        "cross_d": [
+          50,
+          0,
+          0,
+          0
+        ],
+        "same_pm_surv": 33450,
+        "same_d": [
+          27415,
+          6015,
+          20,
+          0
+        ]
+      },
+      "Bip_m3_M23": {
+        "min_s": 3,
+        "M_lim": 23,
+        "bipartite": true,
+        "forb": [
+          4,
+          8
+        ],
+        "depth": 4,
+        "bound": "max S(K) >= 25 (non-3-conn >= 27, Garcia bip min S <= 12)",
+        "vc_pairs": 65,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 4972,
+        "c1s_tot": 268870,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 105966,
+        "cross_d": [
+          96777,
+          8778,
+          411,
+          0
+        ],
+        "same_pm_surv": 196350,
+        "same_d": [
+          161576,
+          33006,
+          1768,
+          0
+        ]
+      },
+      "Bip_m13_M25": {
+        "min_s": 13,
+        "M_lim": 25,
+        "bipartite": true,
+        "forb": [
+          4,
+          8
+        ],
+        "depth": 4,
+        "bound": "uncond bridgeless bip min S=13 => max S >= 27 > 26",
+        "vc_pairs": 28,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 1039,
+        "c1s_tot": 211010,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 25828,
+        "cross_d": [
+          25203,
+          625,
+          0,
+          0
+        ],
+        "same_pm_surv": 182422,
+        "same_d": [
+          157500,
+          24922,
+          0,
+          0
+        ]
+      },
+      "C16_Gen_m2_M20": {
+        "min_s": 2,
+        "M_lim": 20,
+        "bipartite": false,
+        "forb": [
+          4,
+          8,
+          16
+        ],
+        "depth": 4,
+        "bound": "{C4,C8,C16}-free max S(K) >= 21 (non-3-conn >= 23, Garcia min S <= 10)",
+        "vc_pairs": 89,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 14867,
+        "c1s_tot": 682058,
+        "cross_leg1_chk": 15628,
+        "cross_leg1_d": [
+          1392,
+          7998,
+          6238,
+          0
+        ],
+        "cross_pm_surv": 219107,
+        "cross_d": [
+          206143,
+          12890,
+          74,
+          0
+        ],
+        "same_pm_surv": 514988,
+        "same_d": [
+          268980,
+          211727,
+          33323,
+          958
+        ]
+      },
+      "C16_Bip_m3_M25": {
+        "min_s": 3,
+        "M_lim": 25,
+        "bipartite": true,
+        "forb": [
+          4,
+          8,
+          16
+        ],
+        "depth": 4,
+        "bound": "{C4,C8,C16}-free max S(K) >= 27 (non-3-conn >= 29, Garcia bip min S <= 13, series >= 28k-1)",
+        "vc_pairs": 74,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 1494,
+        "c1s_tot": 298456,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 112572,
+        "cross_d": [
+          111776,
+          796,
+          0,
+          0
+        ],
+        "same_pm_surv": 284846,
+        "same_d": [
+          253176,
+          31660,
+          10,
+          0
+        ]
+      },
+      "C32_Bip_m3_M27": {
+        "min_s": 3,
+        "M_lim": 27,
+        "bipartite": true,
+        "forb": [
+          4,
+          8,
+          16,
+          32
+        ],
+        "depth": 4,
+        "bound": "{C4,C8,C16,C32}-free max S(K) >= 29 (non-3-conn >= 31, Garcia bip min S <= 14, series >= 30k-1, |V(G)| >= 60)",
+        "vc_pairs": 81,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 2247,
+        "c1s_tot": 321490,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 206958,
+        "cross_d": [
+          201509,
+          5449,
+          0,
+          0
+        ],
+        "same_pm_surv": 398366,
+        "same_d": [
+          355366,
+          42978,
+          22,
+          0
+        ]
+      },
+      "C32_Gen_m2_M21": {
+        "min_s": 2,
+        "M_lim": 21,
+        "bipartite": false,
+        "forb": [
+          4,
+          8,
+          16,
+          32
+        ],
+        "depth": 4,
+        "bound": "{C4,C8,C16,C32}-free max S(K) >= 22 (non-3-conn >= 24, Garcia min S <= 11, series >= 23k-1, |V(G)| >= 48)",
+        "vc_pairs": 93,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 38901,
+        "c1s_tot": 1355463,
+        "cross_leg1_chk": 21433,
+        "cross_leg1_d": [
+          1107,
+          7788,
+          12538,
+          0
+        ],
+        "cross_pm_surv": 382233,
+        "cross_d": [
+          341347,
+          40528,
+          358,
+          0
+        ],
+        "same_pm_surv": 710691,
+        "same_d": [
+          397084,
+          287765,
+          25458,
+          384
+        ]
+      }
+    },
+    "order_lower_bounds": {
+      "C32_non_3_edge_conn_general": 48,
+      "C32_non_3_edge_conn_bipartite": 60
+    }
+  }
+}

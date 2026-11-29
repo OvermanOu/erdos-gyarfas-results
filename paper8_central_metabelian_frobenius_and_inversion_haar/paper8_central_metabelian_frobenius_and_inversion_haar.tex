@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+
+\title{\textbf{Exception-Free Universal Frobenius, Odd-Kernel Inversion Quotients, $M_2$ Barrier, and Central-Metabelian Cubic Haar Lifting}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending Paper~VI, we eliminate every remaining Frobenius exception and prove two universal derived-length $\le 3$ lifting theorems for connected cubic three-shift bipartite Haar graphs $\mathcal{H}(\Gamma; S)$. Closing $F_{20}$ Orbit~B across both Galois conjugates $t \in \{2,3\}$ makes the universal even-order Frobenius theorem ($e \ge 4$) exception-free. Via universal odd-kernel inversion pre-images $U_{\mathrm{inv}} = \mathbb{Z} \rtimes_{\mathrm{inv}} \mathbb{Z}^2$ and $D_\infty \times \mathbb{Z}$, we close all non-abelian orbits of $C_n \rtimes_{\mathrm{inv}} C_4$ ($n \ge 4$), $C_n \rtimes_{\mathrm{inv}} C_6$ ($n \ge 3$), and the canonical involutive $D_\infty \times \mathbb{Z}$ orbit of $D_{2n} \times C_r$ ($r \ge 8$, $n \nmid 4$), contrasted against $L \le 12$ cutwidth/2-generator obstructions on $D_\infty \times C_2$ and $K_0 = \mathbb{Z} \rtimes_{\mathrm{inv}} \mathbb{Z}$. Exhaustive search in the free metabelian group $M_2 = F_2/F_2''$ proves $0$ vertex-disjoint $\Theta(L,L,L)$ for $L \in \{8, 12, 16\}$ ($144$ triple endpoints at $L=16$), establishing sharpness of $L = 32$; $M_2$-closed $\Theta(32)$ witnesses and Haar Shore-1 $\leftrightarrow$ Inverse-Shift Duality compress $\mathbb{Z}[\omega]\rtimes C_6$ Orbits~A and~B to $[7]$ and $\mathbb{Z}[i]\rtimes C_4$ Orbit~A to $[3,5,13]$. Finally, via $\mathbb{Z}^2$-balanced Laurent resultant/GCD elimination, we establish the Universal Central-Metabelian Frobenius Theorem for arbitrary finite abelian central factors $B$ and fixed-point-free (irreducible or reducible) Frobenius modules $C_p^d \rtimes C_e$ with zero exceptions across all $e \ge 4$ (Orbit~A; $e=3$ reduced to $F_{21}$, $|F_{21}| = 21 < 23 < 24$) and all $e \ge 5$ (Orbit~B $(0,k),(1,2k)$), alongside exhaustive all-orbit closure of $F_{20}$, $F_{42}$ ($24$ types), and $\mathbb{F}_9 \rtimes C_4$.
+\end{abstract}
+
+\section{Main Theorems}
+All claims below are machine-verified deterministically by \texttt{verify\_paper8.py} and locked to \texttt{certificates/paper8\_certificates.json}.
+
+\begin{theorem}[Exception-Free Even Frobenius and Universal Inversion Quotients]
+(a) $W_{F_{20},B} = (\texttt{"01010121"}, \texttt{"12101010"}, \texttt{"20120212"})$ yields an exact $\Theta(8)$ across both $t \in \{2,3\}$ and all Orbit~B scalings of $F_{20}$.
+(b) Over $U_{\mathrm{inv}} = \mathbb{Z} \rtimes_{\mathrm{inv}} \mathbb{Z}^2$, $W_{U_{\mathrm{inv}}}$ has kernel torsion $[2]$ only; orbit-complete $\Theta(8)$ witnesses cover all $3$ orbits of $C_n \rtimes_{\mathrm{inv}} C_4$ ($n \ge 4$, $\max|x|=3$) and all $4$ non-abelian orbits of $C_n \rtimes_{\mathrm{inv}} C_6$ ($n \ge 3$, $\max|x|=2$), while $W_{D_\infty \times \mathbb{Z}}$ ($\Theta(16)$) covers the canonical involutive $D_\infty \times \mathbb{Z}$ orbit of $D_{2n} \times C_r$ ($r \ge 8$, $n \nmid 4$, $\gcd(b_1, r)=1$, $2b_2 \equiv 0 \pmod{r}$). Conversely, $D_\infty \times C_2$ (abelianization $C_2^3$) and $K_0 = \mathbb{Z} \rtimes_{\mathrm{inv}} \mathbb{Z}$ admit $0$ $\Theta(L,L,L)$ up to $L=12$.
+\end{theorem}
+
+\begin{theorem}[Sharp $M_2$ Barrier, $M_2$-Closed Lifting, and Shore-1 Duality]
+$M_2$ admits $0$ vertex-disjoint $\Theta(L,L,L)$ for $L \in \{8, 12, 16\}$. Via Haar Shore-0 $\leftrightarrow$ Shore-1 inverse-shift duality, $M_2$-closed $\Theta(32)$ witnesses reduce $\mathbb{Z}[\omega]\rtimes C_6$ Orbits~A and~B to $[7]$ and $\mathbb{Z}[i]\rtimes C_4$ Orbit~A to $[3, 5, 13]$, verified physically on $\Gamma_4, \Gamma_{10}$ of order $3^{13}\cdot 11^5\cdot 390$ ($C_{256}$).
+\end{theorem}
+
+\begin{theorem}[Universal Central-Metabelian Frobenius Lifting]
+For every odd prime $p$, $d \ge 1$, every finite abelian central factor $B$, and every fixed-point-free (irreducible or reducible) $C_p^d \rtimes C_e$ module:
+(a) Orbit~A is $\mathbb{Z}^2$-balanced closed with zero exceptions for all $e \ge 4$ (closing all $6$ irreducible factors and all $4$ mixed-eigenvalue reducible direct sums; $e=3$ reduced to pigeonhole $F_{21}$, $|F_{21}| = 21 < 23 < 24$);
+(b) Orbit~B $(0,k),(1,2k)$ is closed with zero exceptions for all $e \ge 5$;
+(c) All generating-pair orbits of $F_{20}$, $F_{42}$ ($24$ types), and $\mathbb{F}_9 \rtimes C_4$ admit $\mathbb{Z}^2$-balanced closure, verified on collision-free $\mathrm{dl}=3$, $O_2=1$, $B \ne 1$ extensions up to order $5^{17}\cdot 1224 > 9.3 \times 10^{14}$.
+\end{theorem}
+
+\end{document}

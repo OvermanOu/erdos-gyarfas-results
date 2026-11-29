@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Erdos-Gyarfas Results: Universal Solvable DL<=3 & Simple Haar Graphs, Multi-Step Stretch >= 16/21, Safe 2+2 Splitting, Nilpotent Class-9 Lifting, Semidirect C1..C6 & Sharp 38-Vertex Bipartite Bound"
+title: "Erdos-Gyarfas Results: Central-Metabelian Frobenius & Universal Inversion Haar Graphs, C99 Stretch >= 22/29 & C32 Atom Order Bounds, Solvable DL<=3, Multi-Step Stretch & Safe 2+2 Splitting"
 message: "If you use these proofs, software verifiers, or certificates in your research, please cite them as below."
 type: software
 authors:
@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/OvermanOu/erdos-gyarfas-results"
 url: "https://github.com/OvermanOu/erdos-gyarfas-results"
 license: "MIT"
-version: "5.0.0"
+version: "6.0.0"
 date-released: "2026-11-29"
 keywords:
   - "Erdos-Gyarfas conjecture"

@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{\textbf{Zero-Overflow C99/OpenMP Stretch Engine, Unconditional $\min S \le 13$ Bipartite Bounds, and $\{C_4, C_8, C_{16}, C_{32}\}$-Free Minimal-Counterexample Atom Order Lower Bounds}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Accelerating Paper~VII's \texttt{DEAD\_V} elimination framework into a portable zero-overflow C99/OpenMP engine (\texttt{stretch\_p9\_engine.c}, $128$-bit bitmasks, depth-$4$ lookahead, parameterized forbidden cycle mask, and exact $V = C$ MRV backtracking), we establish sharp stretch frontiers across eight deterministic regimes (\texttt{failed = 0}, \texttt{overflows = 0}, \texttt{vc\_sols = 0}). In the pure $\{C_4, C_8\}$-free class, we push $K^+$-$3$-connected internally cubic stretch to $\max S(K) \ge 18$ general ($\ge 20$ non-$3$-connected, Garcia unconditional for $\min S \le 9$, unconditional bridgeless $\min S = 13 \implies \ge 20$) and $\max S(K) \ge 25$ bipartite ($\ge 27$ non-$3$-connected, closing all odd thresholds $\min S \le 13$ unconditionally via $\max S \ge 27 > 26$). Under hereditary counterexample cycle-freeness inside $2$-edge-cut $3$-connected atoms, $\{C_4, C_8, C_{16}\}$-free stretch reaches $\ge 21$ general / $\ge 27$ bipartite, and $\{C_4, C_8, C_{16}, C_{32}\}$-free stretch reaches $\max S(K) \ge 22$ general ($\ge 24$ non-$3$-connected) and $\max S(K) \ge 29$ bipartite ($\ge 31$ non-$3$-connected). By Handshaking parity ($3|V(H_i)|-2$ even), any non-$3$-edge-connected cubic minimal counterexample satisfies $|V(G)| \ge 48$ (general) and $|V(G)| \ge 60$ (bipartite).
+\end{abstract}
+
+\section{Main Results}
+\begin{theorem}[Pure $\{C_4, C_8\}$-Free Global and $\min S = 13$ Bounds]
+Every $K^+$-$3$-connected internally cubic $\{C_4, C_8\}$-free two-attachment gadget $K$ satisfies $\max S(K) \ge 18$ (general) and $\max S(K) \ge 25$ (bipartite). For any bridgeless two-attachment cubic gadget $H$, $\min S(H) = 13 \implies \max S(H) \ge 20$ unconditionally (general) and $\min S(H) = 13 \implies \max S(H) \ge 27 > 26$ unconditionally (bipartite).
+\end{theorem}
+
+\begin{theorem}[Minimal-Counterexample $\{C_4, C_8, C_{16}, C_{32}\}$-Free Atom Stretch and Order Bounds]
+In the $\{C_4, C_8, C_{16}\}$-free class, $\max S(K) \ge 21$ (general) and $\ge 27$ (bipartite). In the $\{C_4, C_8, C_{16}, C_{32}\}$-free class, $\max S(K) \ge 22$ (general; $H^+$ non-$3$-connected $\ge 24$; $k$-atom series $\ge 23k-1$) and $\max S(K) \ge 29$ (bipartite; $H^+$ non-$3$-connected $\ge 31$; unconditional bridgeless Garcia for $\min S \le 14$; $k$-atom series $\ge 30k-1$). Consequently, every non-$3$-edge-connected cubic minimal counterexample $G$ satisfies $|V(G)| \ge 48$ (general, by Handshaking evenness $|V(H_i)| \ge 24$) and $|V(G)| \ge 60$ (bipartite).
+\end{theorem}
+
+\end{document}

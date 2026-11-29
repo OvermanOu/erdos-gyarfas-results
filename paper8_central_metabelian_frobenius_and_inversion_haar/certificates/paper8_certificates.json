@@ -1,0 +1,138 @@
+{
+  "paper": "Paper VIII: Exception-Free Even Frobenius, Universal Inversion Quotients, M_2 Barrier, and Universal Central-Metabelian Frobenius Lifting",
+  "status": "PASS",
+  "section1_exception_free_frob": {
+    "W_F20_ORBIT_B": [
+      "01010121",
+      "12101010",
+      "20120212"
+    ],
+    "F20_OrbitB_t2_t3_all_scalings": true,
+    "F3_4_rtimes_F20_order1620_cycle": 64,
+    "F7_4_rtimes_F20_order48020_cycle": 128,
+    "C2_4_rtimes_F20_order320_cycle": 16
+  },
+  "section2_universal_inversion": {
+    "u_inv_uv0_x": [
+      2
+    ],
+    "zc4_all_3_orbits_diffs": [
+      1,
+      2,
+      3
+    ],
+    "zc6_all_4_orbits_diffs": [
+      1,
+      2
+    ],
+    "dinf_z_theta16_u0_xs": [
+      2,
+      4
+    ],
+    "dinf_z_theta16_max_u": 7,
+    "dinf_c2_and_k0_zero_up_to_12": true,
+    "physical_controls": {
+      "F3_4_rtimes_C5C4": 64,
+      "F3_4_rtimes_C5C8": 64,
+      "F3_4_rtimes_D10xC8_order6480": 128
+    }
+  },
+  "section3_m2_barrier_and_duality": {
+    "free_M2_barrier": {
+      "8": {
+        "triple_endpoints": 0,
+        "thetas": 0
+      },
+      "12": {
+        "triple_endpoints": 0,
+        "thetas": 0
+      },
+      "16": {
+        "triple_endpoints": 144,
+        "thetas": 0
+      }
+    },
+    "Z_w_C6B_bad_primes": [
+      7
+    ],
+    "Z_w_C6A_combined_bad_primes": [
+      7
+    ],
+    "Z_i_C4A_combined_bad_primes": [
+      3,
+      5,
+      13
+    ],
+    "galois_s3_hits": {
+      "C13_C6_Shore0": {
+        "4": 2
+      },
+      "C17_C4_Shore0": {
+        "4": 2,
+        "13": 2
+      },
+      "C13_C6_Shore1_dual_t10": 1
+    },
+    "Gamma4_order3e13x11e5x390_cycle": 256,
+    "Gamma10_shore1_cycle": 256
+  },
+  "section4_central_metabelian_frob": {
+    "orbit_A_bad_e4": [
+      5
+    ],
+    "orbit_A_bad_e6": [],
+    "orbit_A_5_max_k": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "orbit_A_5_surviving": {
+      "3": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "11": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ]
+    },
+    "finite_6_plus_4_reducible_patches_verified": true,
+    "orbit_A_e3_F21_theta8": 0,
+    "orbit_B_3_max_k": [
+      5,
+      5,
+      5
+    ],
+    "orbit_B_3_surviving": [],
+    "F20_F42_F9C4_all_orbits_closed": true,
+    "central_controls": {
+      "C7xF20": 64,
+      "C11xF42": 256,
+      "C9xC17C8": 256
+    }
+  }
+}
