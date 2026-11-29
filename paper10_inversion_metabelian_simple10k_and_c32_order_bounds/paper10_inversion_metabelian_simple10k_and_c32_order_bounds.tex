@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{\textbf{Universal Inversion-Metabelian Lifting, Complete Exhaustion of Finite Simple Groups $|Q| < 10{,}000$, and 2-DFS Minimal-Counterexample Order Bounds $|V(G)| \ge 68, 52$}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We establish three conclusive advances toward the Erd\H{o}s--Gy\'arf\'as $2^k$-cycle conjecture across group-structured cubic Haar graphs and general $2$-connected cubic minimal counterexamples. First, lifting through the $2$-dimensional universal pre-image $U_{\mathrm{inv},2} = \mathbb{Z}^2 \rtimes_{\mathrm{inv}} \mathbb{Z}^2$ eliminates all odd-kernel and cyclic-quotient hypotheses from Paper~VIII: across the complete $5$-case dichotomy on $(2a_1, 2a_2) \in A^2$, every $2$-generated non-abelian inversion-metabelian quotient $Q = V \rtimes_{\mathrm{inv}} A$ either reduces to Paper~VI (Case~1 dihedral, or $4v_1 = 0 \implies Q' \le Z(Q)$ nilpotency class $2$) or realizes an exact vertex-disjoint $\Theta(8)/\Theta(16)$, leaving solely the sharp Cutwidth-$3$ barrier $C_3 \rtimes_{\mathrm{inv}} C_{2m}$ ($2m \ge 8$, Orbit~A). Second, our C99/OpenMP exact engine (\texttt{simple\_p10\_engine.c}) proves normal-closure simplicity from first principles and exhausts all $11$ finite non-abelian simple groups $1{,}000 \le |Q| < 10{,}000$---including $\mathrm{PSL}_2(13..27)$, $A_7$, $\mathrm{PSL}_3(3)$, $\mathrm{PSU}_3(3)$, and sporadic $M_{11}$---across $51{,}358$ $Q$-conjugacy orbits ($334{,}041{,}624$ generating pairs) with $0$ missed orbits, resolving all $16/16$ finite simple groups $|Q| < 10{,}000$. Third, introducing two-pass $0$--$1$ side-path precomputation and iterative degree-$2$ chain-jumping (\texttt{stretch\_p10\_engine.c}, $\approx 8.9\times$ speedup), we push $\{C_4, C_8, C_{16}, C_{32}\}$-free $3$-connected atom stretch to $\max S(K) \ge 33$ (bipartite) and $\max S(K) \ge 24$ (general) with \texttt{failed = 0, overflows = 0, vc\_sols = 0}, forcing every non-$3$-edge-connected cubic minimal counterexample to satisfy $|V(G)| \ge 68 > 66$ (bipartite) and $|V(G)| \ge 52 > 50$ (general), strictly surpassing Ducoffe--Dumitru (\texttt{arXiv:2609.28594}, 2026).
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[Universal Inversion-Metabelian Theorem]
+Every $2$-generated non-abelian inversion-metabelian quotient $Q = V \rtimes_{\mathrm{inv}} A$ ($2v_1 \ne 0$, arbitrary abelian $V, A$) either reduces to Paper~VI (Case~1 dihedral $D_{2k}/D_\infty$, or $4v_1 = 0$ giving $Q' = \langle 2v_1 \rangle \le Z(Q)$ class $2$ across Cases~2a, 2b, 3, 4) or admits an exact vertex-disjoint $\Theta(8)/\Theta(16)$ ($dy = 0$ on all even-$v$ collisions), leaving solely Cutwidth-$3$ Orbit~A $C_3 \rtimes_{\mathrm{inv}} C_{2m}$ ($2m \ge 8$).
+\end{theorem}
+
+\begin{theorem}[Complete Exhaustion of All Finite Simple Groups $|Q| < 10{,}000$]
+Every $2$-element generating pair across all $16$ finite non-abelian simple groups $|Q| < 10{,}000$ ($141$ orbits below $1{,}000$ in Paper~VI plus $51{,}358$ orbits / $334{,}041{,}624$ pairs across the $11$ groups in $[1{,}000, 10{,}000)$ in \texttt{simple\_p10\_engine.c}) contains a verified vertex-disjoint $\Theta(L, L, L)$ ($L \le 64$, \texttt{total\_missed = 0}).
+\end{theorem}
+
+\begin{theorem}[2-DFS Atom Stretch and Order Lower Bounds $|V(G)| \ge 68, 52$]
+In the $\{C_4, C_8, C_{16}, C_{32}\}$-free class (\texttt{failed = 0, overflows = 0, vc\_sols = 0}), every $K^+$-$3$-connected internally cubic atom satisfies $\max S(K) \ge 33$ (bipartite \texttt{C32\_Bip\_m3\_M31}: $H^+$ non-$3$-connected $\ge 35$, unconditional bipartite Garcia $\min S \le 16$, $k$-atom series $\ge 34k - 1$) and $\max S(K) \ge 24$ (general \texttt{C32\_Gen\_m2\_M23}: $H^+$ non-$3$-connected $\ge 26$, unconditional Garcia $\min S \le 12$, $k$-atom series $\ge 25k - 1$). By Handshaking parity ($|V(H_i)|$ even), every non-$3$-edge-connected cubic minimal counterexample satisfies $|V(G)| \ge 68$ (bipartite) and $|V(G)| \ge 52$ (general).
+\end{theorem}
+
+\end{document}

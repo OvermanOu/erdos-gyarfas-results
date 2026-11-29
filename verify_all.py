@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Top-level verification runner for OvermanOu/erdos-gyarfas-results.
 
-Runs all standalone standard-library verifiers (Papers I through IX),
+Runs all standalone standard-library verifiers (Papers I through X),
 checks JSON certificate parity, asserts status == "PASS", and exits 0.
 
 Usage:
@@ -25,6 +25,7 @@ VERIFIERS = [
     ("Paper VII (Multi-Step DEAD_V Stretch, Safe 2+2 Splitting & Covering Bridge)", ROOT / "paper7_stretch_safe_splitting_and_covering_bridge" / "verify_paper7.py"),
     ("Paper VIII (Exception-Free Even Frobenius, Universal Inversion & Central-Metabelian Frobenius)", ROOT / "paper8_central_metabelian_frobenius_and_inversion_haar" / "verify_paper8.py"),
     ("Paper IX (Zero-Overflow C99 Stretch Engine, min S<=13 Bipartite & C32 Atom Order Bounds)", ROOT / "paper9_c99_stretch_and_c32_minimal_atoms" / "verify_paper9.py"),
+    ("Paper X (Universal Inversion-Metabelian, Simple |Q|<10,000 Exhaustion & 2-DFS Order Bounds 68, 52)", ROOT / "paper10_inversion_metabelian_simple10k_and_c32_order_bounds" / "verify_paper10.py"),
 ]
 
 
