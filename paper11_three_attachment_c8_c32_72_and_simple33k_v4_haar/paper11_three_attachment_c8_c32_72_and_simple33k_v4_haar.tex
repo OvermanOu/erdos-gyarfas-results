@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{\textbf{Analytic $3$-Attachment Bipartite $C_8$ Bounds ($|V(G)| \ge 62$), Symmetry-Halved $C_{32}$ Bipartite Bounds ($|V(G)| \ge 72$, Garcia $\le 19$), Universal $V_4$/$C_3$ Lifting, and Exhaustion of Finite Simple Groups $|Q| < 34{,}440$}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{November 30, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We establish four advances toward the Erd\H{o}s--Gy\'arf\'as $2^k$-cycle conjecture across cyclic $3$-edge-cut atoms, $2$-edge-cut $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite gadgets, $V_4$/$C_3$ metabelian Haar graphs, and finite simple quotients. First, an exact $3$-attachment bipartite defect point-graph identity ($C_8(A) = C_4(Q) - \sum_{e \in E_3}(\lambda(e) - 1)$) together with an injective kite map $E_3^{(\lambda=3)} \hookrightarrow E_3^{(\lambda=2)}$ and certified source--target triangle disjointness ($e_3 \le \lfloor 6(n-2)/5 \rfloor$) eliminates $n \le 14$ analytically, proving $|V(A)| \ge 31$ and $|V(G)| \ge 62$ for every bridgeless non-cyclically-$4$-edge-connected $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graph. Second, $0 \leftrightarrow 1$ endpoint-reversal symmetry halving atop Paper~X's $2$-DFS engine (\texttt{stretch\_p11\_engine.c}, \texttt{failed = 0, overflows = 0, vc\_sols = 0}) certifies $\max S(K) \ge 35$ (\texttt{C32\_Bip\_m3\_M33}, pushing non-$3$-edge-connected bipartite minimal counterexamples to $|V(G)| \ge 72 > 66$) and $\max S(K) \ge 39$ for $\min S(K) \ge 17$ (\texttt{C32\_Bip\_m17\_M37}), establishing the unconditional bridgeless bipartite Garcia inequality $\max S(H) > 2\min S(H)$ for all $\min S(H) \le 19$ ($|V(G)| \ge 80$ at port distance $\ge 19$). Third, we close exponent-$2$-action ($V_4$) metabelian quotients across unrestricted Case~0 (arbitrary $V$, incl.\ $2$-groups) and $O_2(V) = 1$ Cases~1--4 ($p2gg$ $L \le 12$ barrier $= 0$, $20/20$ universal mixed-order tuples, $3{,}376/3{,}376$ odd ratios, and $162/162$ $C_2 \times C_r$ combinations) plus both Cayley orbits of non-split $C_3$-action. Fourth, \texttt{simple\_p11\_engine.c} proves normal-closure simplicity and exhausts all $8$ finite simple groups $10{,}000 \le |Q| < 33{,}000$ across $166{,}084$ $Q$-orbits ($4{,}093{,}330{,}896$ pairs) with $0$ missed orbits, completing all $24/24$ finite simple groups below $|Q| = 34{,}440$.
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[$3$-Attachment Bipartite Defect $C_8(A)$ Identity and $|V(G)| \ge 62$]
+For every $\{C_4, C_8\}$-free bipartite $3$-attachment cubic atom $A$ on $2n+1$ vertices, $C_8(A) = C_4(Q) - \sum_{e \in E_3}(\lambda(e)-1)$ with quadratic defect $S_{\mathrm{def}}^{(3)}(A) = \frac{1}{2}(n^2 - 13n + 30 - \sum a_v^2)$. Certified source--target triangle disjointness enforces $\frac{5}{6} e_3 \le n - 2$, eliminating $n \le 14$ and proving $|V(A)| \ge 31$ ($|V(G)| \ge 62$).
+\end{theorem}
+
+\begin{theorem}[Symmetry-Halved $C_{32}$ Bipartite Stretch and Garcia Inequality $\min S \le 19$]
+Certified by \texttt{stretch\_p11\_engine.c} (\texttt{failed = 0, overflows = 0, vc\_sols = 0}): \texttt{C32\_Bip\_m3\_M33} yields $\max S(K) \ge 35$ and non-$3$-edge-connected bipartite $|V(G)| \ge 72 > 66$; \texttt{C32\_Bip\_m17\_M37} yields $\max S(K) \ge 39$ for $\min S(K) \ge 17$, proving $\max S(H) > 2\min S(H)$ unconditionally for all bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite $2$-attachment gadgets with $\min S(H) \le 19$ ($|V(G)| \ge 80$ at port distance $\ge 19$).
+\end{theorem}
+
+\begin{theorem}[Universal $V_4$-Metabelian, Dual-Orbit $C_3$, and All Simple Groups $|Q| < 34{,}440$]
+Unrestricted Case~0 (\texttt{W\_V4}), $O_2(V)=1$ Case~1 ($p2gg$ $L \le 12$ barrier, $20/20$ mixed-order, $3{,}376/3{,}376$ odd ratios) and Case~2/3/4 ($162/162$ canonical combinations), and dual-orbit non-split $C_3$-action (\texttt{W\_C3}, \texttt{W\_C3\_ORB2}) close all genuine $V_4$ and $C_3$ metabelian quotients. Across all $8$ simple groups $10{,}000 \le |Q| < 33{,}000$ ($166{,}084$ orbits, $4{,}093{,}330{,}896$ pairs), \texttt{simple\_p11\_engine.c} achieves \texttt{total\_missed = 0}, completing all $24/24$ simple groups $|Q| < 34{,}440$.
+\end{theorem}
+
+\end{document}

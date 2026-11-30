@@ -1,0 +1,625 @@
+{
+  "paper": "Paper XI: 3-Attachment Bipartite Defect C8 Bound (|V(G)| >= 62), Symmetry-Halved C32 Bipartite Order Bounds (|V(G)| >= 72, Garcia <= 19, dist >= 19 => 80), Universal V4/p2gg & Non-Split C3 Theorems, and Exhaustion of All Finite Simple Groups |Q| < 34,440",
+  "status": "PASS",
+  "part1_3att_c8_and_c32_72": {
+    "controls": {
+      "Heawood-v": {
+        "n": 6,
+        "order_A": 13,
+        "sum_a2": 6,
+        "C8": 9,
+        "C4_Q": 45,
+        "W": 36,
+        "S_def": -9
+      },
+      "MobiusKantor-v": {
+        "n": 7,
+        "order_A": 15,
+        "sum_a2": 6,
+        "C8": 15,
+        "C4_Q": 51,
+        "W": 36,
+        "S_def": -9
+      },
+      "Desargues-v": {
+        "n": 9,
+        "order_A": 19,
+        "sum_a2": 6,
+        "C8": 21,
+        "C4_Q": 57,
+        "W": 36,
+        "S_def": -6
+      },
+      "B19-v": {
+        "n": 18,
+        "order_A": 37,
+        "sum_a2": 6,
+        "C8": 0,
+        "C4_Q": 45,
+        "W": 45,
+        "S_def": 57
+      },
+      "B19_swap_P3_K2": {
+        "n": 18,
+        "order_A": 37,
+        "sum_a2": 8,
+        "C8": 8,
+        "C4_Q": 52,
+        "W": 44,
+        "S_def": 56
+      },
+      "B19_swap_P4": {
+        "n": 18,
+        "order_A": 37,
+        "sum_a2": 10,
+        "C8": 12,
+        "C4_Q": 55,
+        "W": 43,
+        "S_def": 55
+      },
+      "B19_swap_K3": {
+        "n": 18,
+        "order_A": 37,
+        "sum_a2": 12,
+        "C8": 19,
+        "C4_Q": 58,
+        "W": 39,
+        "S_def": 54
+      },
+      "B19_swap_K1_3": {
+        "n": 18,
+        "order_A": 37,
+        "sum_a2": 12,
+        "C8": 14,
+        "C4_Q": 57,
+        "W": 43,
+        "S_def": 54
+      }
+    },
+    "source_target_disjointness_realizations": {
+      "claim4a_orient2_disjoint": 0,
+      "claim4a_orient2_overlap": 0,
+      "claim4a_orient3_disjoint": 0,
+      "claim4a_orient3_overlap": 0,
+      "claim4b_mutual_2star": 0,
+      "claim4b_directed_path": 0,
+      "claim4b_target_center3_12": 0,
+      "claim4b_target_center3_15": 0,
+      "claim4b_target_center3_25": 0,
+      "claim4b_target_center3_56": 0
+    },
+    "feasible_profiles": {
+      "3K2": {
+        "counts_baseline_n_le_16": {
+          "14": 2,
+          "15": 18,
+          "16": 58
+        },
+        "counts_with_e3_cap_n_le_16": {
+          "15": 6,
+          "16": 36
+        },
+        "n14_baseline_profiles": [
+          [
+            0,
+            18,
+            18
+          ],
+          [
+            0,
+            19,
+            17
+          ]
+        ]
+      },
+      "P3+K2": {
+        "counts_baseline_n_le_16": {
+          "14": 1,
+          "15": 14,
+          "16": 51
+        },
+        "counts_with_e3_cap_n_le_16": {
+          "15": 4,
+          "16": 30
+        },
+        "n14_baseline_profiles": [
+          [
+            0,
+            18,
+            18
+          ]
+        ]
+      },
+      "P4": {
+        "counts_baseline_n_le_16": {
+          "15": 11,
+          "16": 45
+        },
+        "counts_with_e3_cap_n_le_16": {
+          "15": 2,
+          "16": 25
+        },
+        "n14_baseline_profiles": []
+      },
+      "K3_or_K13": {
+        "counts_baseline_n_le_16": {
+          "15": 8,
+          "16": 39
+        },
+        "counts_with_e3_cap_n_le_16": {
+          "15": 1,
+          "16": 20
+        },
+        "n14_baseline_profiles": []
+      }
+    },
+    "c99_census": {
+      "Sym_Parity_Gen_m2_M15": {
+        "min_s": 2,
+        "M_lim": 15,
+        "bipartite": false,
+        "forb": [
+          4,
+          8
+        ],
+        "depth": 3,
+        "vc_pairs": 52,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 27,
+        "c1c1_d": [
+          27,
+          0,
+          0
+        ],
+        "c1s_tot": 833,
+        "c1s_d": [
+          833,
+          0,
+          0
+        ],
+        "cross_raw": 10134,
+        "cross_leg1": 1286,
+        "cross_leg1_chk": 1286,
+        "cross_leg1_d": [
+          372,
+          838,
+          76,
+          0
+        ],
+        "cross_pm_surv": 5664,
+        "cross_d": [
+          5611,
+          53,
+          0,
+          0
+        ],
+        "same_pm_surv": 10874,
+        "same_d": [
+          8175,
+          2696,
+          3,
+          0
+        ]
+      },
+      "Sym_Parity_Bip_m3_M19": {
+        "min_s": 3,
+        "M_lim": 19,
+        "bipartite": true,
+        "forb": [
+          4,
+          8
+        ],
+        "depth": 3,
+        "vc_pairs": 44,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 92,
+        "c1c1_d": [
+          92,
+          0,
+          0
+        ],
+        "c1s_tot": 3075,
+        "c1s_d": [
+          3075,
+          0,
+          0
+        ],
+        "cross_raw": 7868,
+        "cross_leg1": 297,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 6105,
+        "cross_d": [
+          6008,
+          97,
+          0,
+          0
+        ],
+        "same_pm_surv": 10862,
+        "same_d": [
+          10375,
+          487,
+          0,
+          0
+        ]
+      },
+      "Sym_Parity_C32_Bip_m3_M27": {
+        "min_s": 3,
+        "M_lim": 27,
+        "bipartite": true,
+        "forb": [
+          4,
+          8,
+          16,
+          32
+        ],
+        "depth": 4,
+        "vc_pairs": 81,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 2247,
+        "c1c1_d": [
+          2225,
+          22,
+          0
+        ],
+        "c1s_tot": 153124,
+        "c1s_d": [
+          152733,
+          391,
+          0
+        ],
+        "cross_raw": 110044,
+        "cross_leg1": 1569,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 103479,
+        "cross_d": [
+          100756,
+          2723,
+          0,
+          0
+        ],
+        "same_pm_surv": 199183,
+        "same_d": [
+          177683,
+          21489,
+          11,
+          0
+        ]
+      },
+      "C32_Bip_m3_M33": {
+        "min_s": 3,
+        "M_lim": 33,
+        "bipartite": true,
+        "forb": [
+          4,
+          8,
+          16,
+          32
+        ],
+        "depth": 4,
+        "bound": "max S(K) >= 35 (H+ non-3-conn >= 37, series >= 36k-1, non-3ec |V(G)| >= 72 > 66)",
+        "vc_pairs": 125,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 38070,
+        "c1c1_d": [
+          37238,
+          832,
+          0
+        ],
+        "c1s_tot": 4949916,
+        "c1s_d": [
+          4816426,
+          133490,
+          0
+        ],
+        "cross_raw": 642962,
+        "cross_leg1": 6680,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 627900,
+        "cross_d": [
+          569585,
+          58287,
+          28,
+          0
+        ],
+        "same_pm_surv": 1537991,
+        "same_d": [
+          872205,
+          658806,
+          6980,
+          0
+        ]
+      },
+      "C32_Bip_m17_M37": {
+        "min_s": 17,
+        "M_lim": 37,
+        "bipartite": true,
+        "forb": [
+          4,
+          8,
+          16,
+          32
+        ],
+        "depth": 4,
+        "bound": "min S(K) >= 17 => max S(K) >= 39 (unconditional bridgeless Garcia min S <= 19, |V(G)| >= 80 at port dist >= 19)",
+        "vc_pairs": 66,
+        "vc_sols": 0,
+        "failed": 0,
+        "overflows": 0,
+        "c1c1_tot": 53105,
+        "c1c1_d": [
+          50370,
+          2735,
+          0
+        ],
+        "c1s_tot": 16810808,
+        "c1s_d": [
+          14882879,
+          1927791,
+          138
+        ],
+        "cross_raw": 453591,
+        "cross_leg1": 5367,
+        "cross_leg1_chk": 0,
+        "cross_leg1_d": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "cross_pm_surv": 438055,
+        "cross_d": [
+          410420,
+          27635,
+          0,
+          0
+        ],
+        "same_pm_surv": 2486674,
+        "same_d": [
+          1091216,
+          1329601,
+          65854,
+          3
+        ]
+      }
+    },
+    "order_bounds": {
+      "3att_C4C8_bipartite_atom": 31,
+      "bridgeless_non_c4ec_C32_bipartite_graph": 62,
+      "C32_non_3ec_bipartite": 72,
+      "C32_non_3ec_bipartite_dist19": 80,
+      "unconditional_bridgeless_C32_bipartite_garcia_min_S": 19
+    }
+  },
+  "part2_v4_c3_and_simple33k": {
+    "case0_V4_even_a_keys": [
+      [
+        -2,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "case2_O2_1_universal_mixed_combos": 162,
+    "case2_max_abs_dXYZ": 6,
+    "case2_max_abs_dv": 6,
+    "case1_p2gg_L8_L12_thetas": {
+      "8": 0,
+      "12": 0
+    },
+    "case1_O2_1_universal_mixed_combos": 20,
+    "case1_max_abs_dXYZ": 4,
+    "case1_odd_ratios_exhausted": 3376,
+    "c3_nonsplit_orbit1_pure_A": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        -3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "c3_nonsplit_orbit2_pure_A": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "physical_O2_1_controls": {
+      "p2gg_F5_6": {
+        "order_digits": 6,
+        "cycle": 256,
+        "ab_word": "0101012010201212"
+      },
+      "V4_2grp_F5_12": {
+        "order_digits": 11,
+        "cycle": 256,
+        "ab_word": "0101012010201212"
+      },
+      "C3_evenkern_F3_108": {
+        "order_digits": 54,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F_3^65 |> Sz(8)": {
+        "order_digits": 36,
+        "cycle": 128,
+        "ab_word": "01012102"
+      },
+      "F_5^8 |> A_8": {
+        "order_digits": 10,
+        "cycle": 256,
+        "ab_word": "0101012010201212"
+      },
+      "F_3^21 |> PSL(3,4)": {
+        "order_digits": 15,
+        "cycle": 128,
+        "ab_word": "01012102"
+      }
+    },
+    "simple_33k_total_orbits": 166084,
+    "simple_33k_total_gen_pairs": 4093330896,
+    "simple_33k_groups": {
+      "PSL(2,29)": {
+        "order": 12180,
+        "classes": 17,
+        "is_simple": true,
+        "q_orbits": 11650,
+        "gen_pairs": 141897000,
+        "theta_4_8_16_32_64": [
+          0,
+          247,
+          10960,
+          407,
+          36
+        ],
+        "missed": 0
+      },
+      "PSL(2,31)": {
+        "order": 14880,
+        "classes": 18,
+        "is_simple": true,
+        "q_orbits": 14270,
+        "gen_pairs": 212337600,
+        "theta_4_8_16_32_64": [
+          0,
+          388,
+          13266,
+          604,
+          12
+        ],
+        "missed": 0
+      },
+      "A_8": {
+        "order": 20160,
+        "classes": 14,
+        "is_simple": true,
+        "q_orbits": 14896,
+        "gen_pairs": 300303360,
+        "theta_4_8_16_32_64": [
+          0,
+          109,
+          14644,
+          143,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(3,4)": {
+        "order": 20160,
+        "classes": 10,
+        "is_simple": true,
+        "q_orbits": 17424,
+        "gen_pairs": 351267840,
+        "theta_4_8_16_32_64": [
+          0,
+          425,
+          16737,
+          262,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(2,37)": {
+        "order": 25308,
+        "classes": 21,
+        "is_simple": true,
+        "q_orbits": 24582,
+        "gen_pairs": 622121256,
+        "theta_4_8_16_32_64": [
+          0,
+          136,
+          22909,
+          1496,
+          41
+        ],
+        "missed": 0
+      },
+      "PSp(4,3)": {
+        "order": 25920,
+        "classes": 20,
+        "is_simple": true,
+        "q_orbits": 23010,
+        "gen_pairs": 596419200,
+        "theta_4_8_16_32_64": [
+          0,
+          179,
+          22195,
+          636,
+          0
+        ],
+        "missed": 0
+      },
+      "Sz(8)": {
+        "order": 29120,
+        "classes": 11,
+        "is_simple": true,
+        "q_orbits": 28602,
+        "gen_pairs": 832890240,
+        "theta_4_8_16_32_64": [
+          0,
+          524,
+          26212,
+          1865,
+          1
+        ],
+        "missed": 0
+      },
+      "PSL(2,32)": {
+        "order": 32736,
+        "classes": 33,
+        "is_simple": true,
+        "q_orbits": 31650,
+        "gen_pairs": 1036094400,
+        "theta_4_8_16_32_64": [
+          0,
+          94,
+          28126,
+          3367,
+          63
+        ],
+        "missed": 0
+      }
+    }
+  }
+}
