@@ -30,6 +30,7 @@ VERIFIERS = [
     ("Paper XII (Sharp 3/4-Attachment Bipartite Bounds |V(G)|>=74,72,86,80, Generic U_{Phi4,2}/U_{Phi6,2} & Simple |Q|<100,000)", ROOT / "paper12_three_four_attachment_bipartite_and_simple100k_c4c6_haar" / "verify_paper12.py"),
     ("Paper XIII (Sharp 5-Attachment Bounds >=70,78, Cyclic 6-EC Ceiling <=70, Deg-4 Cyclotomics & Simple |Q|<200,000)", ROOT / "paper13_five_attachment_c6ec_ceiling_and_simple200k_deg4_cyclotomic" / "verify_paper13.py"),
     ("Paper XIV (6-Attachment Local Atomicity <=70,74, Complete Deg-6 Cyclotomics, Infinite All-Order Bezout Metabelian & Simple |Q|<500,000)", ROOT / "paper14_six_attachment_local_atomicity_bezout_metabelian_and_simple500k" / "verify_paper14.py"),
+    ("Paper XV (7-Attachment Cyclic 7-Cut Dichotomy <=70/72/74, Universal 2-Gen Metabelian Z[x,y] Theorem & Simple |Q|<1,000,000)", ROOT / "paper15_cyclic7_dichotomy_universal_metabelian_and_simple1m" / "verify_paper15.py"),
 ]
 
 

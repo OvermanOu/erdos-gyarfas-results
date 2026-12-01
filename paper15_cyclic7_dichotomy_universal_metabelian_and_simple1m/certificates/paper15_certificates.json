@@ -1,0 +1,319 @@
+{
+  "paper": "Paper XV: Complete k=7 Cyclic 7-Edge Cut Dichotomy (|V(G)| <= 70, 72, 74), Unconditional Universal Two-Generator Metabelian Bezout-Nakayama Theorem, and Exhaustion of All 56/56 Finite Simple Groups |Q| < 1,000,000",
+  "status": "PASS",
+  "c_engine_sha256": {
+    "atom_p15_engine.c": "9e4e442c78b686ea67d1932b42ae04184887ec1286360aee9c0760cc58acb9b1",
+    "simple_p15_engine.c": "94f550b66694efd7b31242204ac9fdd085a5a2e2833d3804d738c9ad6d84b8c2"
+  },
+  "part1_k7_and_cyclic7_dichotomy": {
+    "analytic_k7": {
+      "k7_cut_pairs": [
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "non_matching_subcases_verified": 4,
+      "k7_all_simple_port_topos": 196,
+      "k7_c4_port_topos": 18,
+      "k7_c4_free_port_topos": 178,
+      "n4_c4_free_port_topos": 0,
+      "c8_identity_checks": 178
+    },
+    "circulant_b19_minus_c6_plus_e": {
+      "b19_minus_c6_plus_e_31v": {
+        "order": 31,
+        "v0": 15,
+        "v1": 16,
+        "c4": 0,
+        "c6": 11,
+        "c8": 0,
+        "has_c16": true,
+        "sample_c16": [
+          "u0",
+          "w9",
+          "u2",
+          "w1",
+          "u9",
+          "w12",
+          "u1",
+          "w11",
+          "u4",
+          "w6",
+          "u3",
+          "w10",
+          "u7",
+          "w15",
+          "u13",
+          "w14"
+        ]
+      }
+    },
+    "atom_7att_census": {
+      "k7_c4c8_n4_to_n13": {
+        "orders": "9..27",
+        "max_n": 13,
+        "nodes_n13": 4006879,
+        "sols": 0
+      },
+      "k7_c4c8_n14": {
+        "order": 29,
+        "sols": 0,
+        "nodes": 27903093
+      },
+      "k7_c4c8_n15": {
+        "order": 31,
+        "sols": 2,
+        "nodes": 207864872,
+        "hits": [
+          "k7_topo105"
+        ],
+        "c6": 11,
+        "isomorphic_to": "B(19;{0,1,8})-(C6+e)"
+      },
+      "k7_c16_n15": {
+        "order": 31,
+        "sols": 0,
+        "nodes": 208119040
+      },
+      "k7_c16_n16": {
+        "order": 33,
+        "sols": 0,
+        "nodes": 1672993364
+      },
+      "k7_c16_n17": {
+        "order": 35,
+        "sols": 0,
+        "nodes": 14014983278
+      }
+    },
+    "order_bounds": {
+      "matching_k7_c4c8_min_atom_vertices": 31,
+      "matching_k7_c4c8c16_min_atom_vertices": 37,
+      "matching_k7_pair_min_graph_vertices": 74,
+      "cyclic7_dichotomy_max_vertices_if_c6ec": 72,
+      "unconditional_cyclic7_dichotomy_max_vertices": 70
+    }
+  },
+  "part2_universal_metabelian_zxy": {
+    "traced_witnesses": {
+      "W0": {
+        "length": 64,
+        "distinct_D_factors": 3,
+        "box": [
+          3,
+          5
+        ],
+        "n_nonzero_sym_diffs": 60
+      },
+      "W1": {
+        "length": 64,
+        "distinct_D_factors": 3,
+        "box": [
+          5,
+          4
+        ],
+        "n_nonzero_sym_diffs": 64
+      },
+      "W2": {
+        "length": 64,
+        "distinct_D_factors": 3,
+        "box": [
+          4,
+          3
+        ],
+        "n_nonzero_sym_diffs": 58
+      },
+      "W3": {
+        "length": 32,
+        "distinct_D_factors": 3,
+        "box": [
+          2,
+          2
+        ],
+        "n_nonzero_sym_diffs": 22
+      }
+    },
+    "W16_area_terms": 4,
+    "delta_sym_size": 84,
+    "delta_sym_pm_pairs": 42,
+    "delta_sym_box": [
+      5,
+      5
+    ],
+    "zxy_identities_verified": 18,
+    "total_cofactor_terms": 721,
+    "max_abs_cofactor": 5488,
+    "star_mask": 9,
+    "graph_level_tests": {
+      "01_Abelian_C11xC11": {
+        "passed_lengths": {
+          "W16": 16,
+          "W3": 0,
+          "W0": 0,
+          "W1": 0,
+          "W2": 0
+        }
+      },
+      "02_Split_Central_Z2_C12xC12_m2_star": {
+        "passed_lengths": {
+          "W16": 16,
+          "W3": 0,
+          "W0": 0,
+          "W1": 0,
+          "W2": 0
+        }
+      },
+      "03_NonSplit_Central_Z2_C12xC12": {
+        "passed_lengths": {
+          "W16": 16,
+          "W3": 0,
+          "W0": 0,
+          "W1": 0,
+          "W2": 0
+        }
+      },
+      "04_Heisenberg_Z4_C12xC12": {
+        "passed_lengths": {
+          "W16": 16,
+          "W3": 0,
+          "W0": 0,
+          "W1": 64,
+          "W2": 0
+        }
+      },
+      "05_Char2_NonCentral_Unipotent_F2_x_m1_cube": {
+        "passed_lengths": {
+          "W16": 0,
+          "W3": 0,
+          "W0": 0,
+          "W1": 64,
+          "W2": 64
+        }
+      },
+      "06_Char2_2Var_Unipotent_m2sq": {
+        "passed_lengths": {
+          "W16": 16,
+          "W3": 0,
+          "W0": 0,
+          "W1": 0,
+          "W2": 0
+        }
+      },
+      "07_Char2_F8_C14xC14": {
+        "passed_lengths": {
+          "W16": 0,
+          "W3": 32,
+          "W0": 64,
+          "W1": 64,
+          "W2": 64
+        }
+      },
+      "08_Char3_Involution_C12xC12": {
+        "passed_lengths": {
+          "W16": 0,
+          "W3": 0,
+          "W0": 0,
+          "W1": 64,
+          "W2": 0
+        }
+      },
+      "09_NonSplit_Order625x225_Phi5_Cocycle": {
+        "passed_lengths": {
+          "W16": 0,
+          "W3": 32,
+          "W0": 64,
+          "W1": 0,
+          "W2": 64
+        }
+      },
+      "10_Deg10_Cyclotomic_Phi11_23p20x121": {
+        "passed_lengths": {
+          "W16": 0,
+          "W3": 32,
+          "W0": 64,
+          "W1": 64,
+          "W2": 64
+        }
+      },
+      "11_Mixed_Char_NonSemisimple_F3sq_F5_Z4": {
+        "passed_lengths": {
+          "W16": 16,
+          "W3": 0,
+          "W0": 0,
+          "W1": 64,
+          "W2": 0
+        }
+      },
+      "12_Infinite_TorsionFree_Hyperbolic_t2m3tp1": {
+        "passed_lengths": {
+          "W16": 0,
+          "W3": 32,
+          "W0": 64,
+          "W1": 64,
+          "W2": 64
+        }
+      },
+      "13_Sharpness_Z2xZ2_and_InvCay_C16": {
+        "z2x2_all_fail": {
+          "W16": 0,
+          "W3": 0,
+          "W0": 0,
+          "W1": 0,
+          "W2": 0
+        },
+        "inv_cayley_dih_C11xC11_order": 242,
+        "c16_len": 16
+      }
+    }
+  },
+  "part3_simple_groups_1m": {
+    "cfsg_under_1m_total": 56,
+    "cfsg_under_500k": 47,
+    "cfsg_band_500k_1m": 9,
+    "band_names": [
+      "PSL(2,101)",
+      "PSL(2,103)",
+      "J_2",
+      "PSL(2,107)",
+      "PSL(2,109)",
+      "PSL(2,113)",
+      "PSL(2,121)",
+      "PSL(2,125)",
+      "PSp(4,4)"
+    ],
+    "band_total_q_orbits": 6381796,
+    "band_total_gen_pairs": 4852206519984,
+    "band_total_missed": 0,
+    "cumulative_simple_groups_under_1m": 56,
+    "cumulative_total_q_orbits": 10770701,
+    "cumulative_total_gen_pairs": 5988731751396,
+    "massive_non_solvable_lifts": {
+      "F_2^85 |> PSp(4,4)": {
+        "order_digits": 32,
+        "order_formula": "2^85*979200",
+        "theta_len": 32,
+        "ab_word": "01020102",
+        "cycle_length": 256
+      },
+      "F_2^315 |> J_2": {
+        "order_digits": 101,
+        "order_formula": "2^315*604800",
+        "theta_len": 32,
+        "ab_word": "01020102",
+        "cycle_length": 256
+      },
+      "F_3^102 |> PSL(2,101)": {
+        "order_digits": 55,
+        "order_formula": "3^102*515100",
+        "theta_len": 32,
+        "ab_word": "01012102",
+        "cycle_length": 256
+      }
+    }
+  }
+}

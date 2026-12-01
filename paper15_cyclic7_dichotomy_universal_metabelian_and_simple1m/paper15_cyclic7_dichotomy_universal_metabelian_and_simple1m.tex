@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{\textbf{Exact $7$-Attachment Bipartite Bounds, Cyclic $7$-Edge Cut Dichotomy ($|V(G)| \le 70, 72, 74$), Universal Two-Generator Metabelian B\'ezout--Nakayama Theorem, and Exhaustion of All $56/56$ Finite Simple Groups $|Q| < 1{,}000{,}000$}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{December 2, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We advance both the structural minimal-counterexample frontier and the group-theoretic Haar-graph frontier for the Erd\H{o}s--Gy\'arf\'as conjecture. First, for minimal cyclic $7$-edge cuts $F = \partial(U)$ in bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graphs under $\lambda_c(G) \ge 6$, we establish connectedness of both shores, the unique $\{2,5\}$ cut-degree parity on any matching shore ($d_F \le 1$), complete enumeration of $196$ simple port topologies ($18$ with port-$C_4$, $178$ $C_4$-free), and $178/178$ point-graph $C_8(A)$ identities. Exhaustive OpenMP/MRV search (\texttt{atom\_p15\_engine.c}) yields the sharp $\{C_4, C_8\}$-free matching bound $|V(A)| \ge 31$ (\texttt{sols = 0} for $n=4..14$; unique hit \texttt{k7\_topo105} at $n=15$, $31$v, $207{,}864{,}872$ nodes, explicitly isomorphic to $B(19;\{0,1,8\})-(C_6+v_{\mathrm{ext}})$) and eliminates $\{C_4, C_8, C_{16}\}$-free matching shores through $35$ vertices ($n=17$, $14{,}014{,}983{,}278$ nodes, forcing $|V(A)| \ge 37$). Hence zero matching cyclic $7$-edge cuts exist for $|V(G)| \le 72$ ($|V(G)| \ge 74$), and for $|V(G)| \le 70$ every minimal cyclic $7$-edge cut has a side isomorphic to $C_6+e$ ($7$v) or $\Theta(3,3,3)+e$ ($9$v). Second, in the free metabelian Cayley--Haar module $M_2$ over $\mathbb{Z}[x,y]$, four $M_2$-closed doubled-$\Theta$ witnesses \texttt{W0..W3} ($64,64,64,32$) and $16$-cycle \texttt{W16} define an $84$-element union difference box $\Delta_{\mathrm{sym}}$ ($42$ $\pm$ pairs in $[-5,5]^2 \setminus \{(0,0)\}$) backed by $18/18$ explicit $\mathbb{Z}[x,y]$ polynomial identities ($721$ terms, $\max|c|=5488$, $\mathrm{star\_mask}=9$), resolving every $2$-generator metabelian group (incl.\ abelian and class $\le 3$ nilpotent) whose abelianization avoids $\Delta_{\mathrm{sym}}$ into a simple $16$-, $32$-, or $64$-cycle. Third, \texttt{simple\_p15\_engine.c} ($9$-target $L \in \{32,64,128\}$ MITM) exhausts all $9/9$ simple groups $500{,}000 \le |Q| < 1{,}000{,}000$ (incl.\ $J_2$ and $\mathrm{PSp}_4(4)$) across $6{,}381{,}796$ orbits ($4{,}852{,}206{,}519{,}984$ pairs, $0$ missed), finishing all $56/56$ simple groups $|Q| < 1{,}000{,}000$ ($10{,}770{,}701$ orbits, $5{,}988{,}731{,}751{,}396$ pairs) plus massive non-solvable $256$-cycle lifts up to $101$ digits ($\mathbb{F}_2^{315} \rtimes J_2$, with $O_2=1$ for $\mathbb{F}_3^{102} \rtimes \mathrm{PSL}_2(101)$).
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[Cyclic $7$-Edge Cut Dichotomy ($|V(G)| \le 70, 72, 74$)]
+For any minimal cyclic $7$-edge cut $F=\partial(U)$ in a bridgeless $\{C_4,C_8,C_{16},C_{32}\}$-free bipartite cubic graph $G$ with $\lambda_c(G)\ge 6$, non-matching shores are isomorphic to $C_6+e$ ($7$v) or $\Theta(3,3,3)+e$ ($9$v), while any matching shore satisfies $\{k_0,k_1\}=\{2,5\}$. Exhaustive search gives $\{C_4,C_8\}$-free minimum $31$v ($\cong B(19;\{0,1,8\})-(C_6+e)$) and $\{C_4,C_8,C_{16}\}$-free \texttt{sols=0} through $35$v ($14{,}014{,}983{,}278$ nodes at $n=17$), forcing $|V(A)|\ge 37$, $|V(G)|\ge 74$ for matching $7$-cuts, and non-matching dichotomy on $|V(G)|\le 70$ (and $\le 72$ when $\lambda_c=6$).
+\end{theorem}
+
+\begin{theorem}[Universal Metabelian Theorem & Exhaustion of All $56/56$ Simple Groups $|Q|<10^6$]
+Every $2$-generator metabelian group $G=\langle a,b \rangle$ (incl.\ abelian and class $\le 3$ nilpotent) whose abelianization $A = G/G'$ avoids $\Delta_{\mathrm{sym}}$ ($84$ elements, $42$ $\pm$ pairs in $[-5,5]^2 \setminus \{(0,0)\}$) admits a simple $16$-, $32$-, or $64$-cycle in $\mathrm{BiCay}(G;\{1,a,b\})$ via \texttt{W0..W3} or \texttt{W16}, certified by $18/18$ explicit $\mathbb{Z}[x,y]$ identities ($15$ unit-ideal masks $\Rightarrow G$ abelian $\Rightarrow$ \texttt{W16} gives $C_{16}$; \texttt{star\_mask=9} yields $\mathfrak{m}_2 = \langle 2, x-1, y-1 \rangle \subseteq I$ and explicit $y\cdot f_{W_{16}} \in \mathfrak{m}_2$ closing \texttt{W16} into $C_{16}$). Moreover, \texttt{simple\_p15\_engine.c} exhausts all $9/9$ simple groups $500{,}000 \le |Q| < 1{,}000{,}000$ ($6{,}381{,}796$ orbits, $4{,}852{,}206{,}519{,}984$ pairs, $0$ missed), completing all $56/56$ CFSG simple groups $|Q| < 1{,}000{,}000$ ($10{,}770{,}701$ orbits, $5{,}988{,}731{,}751{,}396$ pairs) alongside massive non-solvable $256$-cycle lifts $\mathbb{F}_2^{85}\rtimes \mathrm{PSp}_4(4)$, $\mathbb{F}_2^{315}\rtimes J_2$, and $\mathbb{F}_3^{102}\rtimes \mathrm{PSL}_2(101)$ ($O_2=1$).
+\end{theorem}
+
+\end{document}

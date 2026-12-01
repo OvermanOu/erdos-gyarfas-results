@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/OvermanOu/erdos-gyarfas-results"
 url: "https://github.com/OvermanOu/erdos-gyarfas-results"
 license: "MIT"
-version: "11.0.0"
-date-released: "2026-12-01"
+version: "12.0.0"
+date-released: "2026-12-02"
 keywords:
   - "Erdos-Gyarfas conjecture"
   - "power-of-two cycles"
