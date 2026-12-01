@@ -1,0 +1,1224 @@
+{
+  "paper": "Paper XIV: Exact 6-Attachment Local Atomicity (|V(G)| <= 70, 74), Complete Degree-6 Cyclotomic & Infinite All-Order Bezout-Unit Metabelian Lifting, and Exhaustion of All 47/47 Finite Simple Groups |Q| < 500,000",
+  "status": "PASS",
+  "part1_6att_and_local_atomicity": {
+    "k6_cut_pairs": [
+      [
+        0,
+        6
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "k60_all_port_topos": 52,
+    "k60_c4_free_port_topos": 41,
+    "k63_port_topos": 37,
+    "sk4_n4_c8": 3,
+    "c8_identity_checks": 78,
+    "local_atoms": {
+      "c6_6v": {
+        "order": 6,
+        "v0": 3,
+        "v1": 3,
+        "c4": 0,
+        "c6": 1,
+        "c8": 0,
+        "has_c16": false
+      },
+      "theta333_8v": {
+        "order": 8,
+        "v0": 4,
+        "v1": 4,
+        "c4": 0,
+        "c6": 3,
+        "c8": 0,
+        "has_c16": false
+      }
+    },
+    "b19_realizations": {
+      "b19_minus_k13_34v": {
+        "order": 34,
+        "v0": 16,
+        "v1": 18,
+        "c4": 0,
+        "c6": 13,
+        "c8": 0,
+        "has_c16": true
+      },
+      "b19_minus_c6_32v": {
+        "order": 32,
+        "v0": 16,
+        "v1": 16,
+        "c4": 0,
+        "c6": 12,
+        "c8": 0,
+        "has_c16": true
+      }
+    },
+    "audited_c99_exhaustions": {
+      "k60_c4c8_n15": {
+        "order": 32,
+        "sols": 0,
+        "nodes": 32730286
+      },
+      "k60_c4c8_n16": {
+        "order": 34,
+        "sols": 1,
+        "nodes": 250957873,
+        "hits": [
+          "k60_topo19"
+        ],
+        "isomorphic_to": "B(19)-K_{1,3}"
+      },
+      "k63_c4c8_n15": {
+        "order": 30,
+        "sols": 0,
+        "nodes": 36831571
+      },
+      "k63_c4c8_n16": {
+        "order": 32,
+        "sols": 4,
+        "nodes": 74560040,
+        "hits": [
+          "k63_topo36"
+        ],
+        "isomorphic_to": "B(19)-C_6"
+      },
+      "k60_c16_n16": {
+        "order": 34,
+        "sols": 0,
+        "nodes": 250978933
+      },
+      "k60_c16_n17": {
+        "order": 36,
+        "sols": 0,
+        "nodes": 2099365013
+      },
+      "k63_c16_n16": {
+        "order": 32,
+        "sols": 0,
+        "nodes": 205479888
+      },
+      "k63_c16_n17": {
+        "order": 34,
+        "sols": 0,
+        "nodes": 1237552825
+      },
+      "k63_c16_n18": {
+        "order": 36,
+        "sols": 0,
+        "nodes": 8352896408
+      }
+    },
+    "order_bounds": {
+      "k60_c4c8_min_atom": 34,
+      "k60_c4c8_min_graph": 68,
+      "k63_nonlocal_c4c8_min_atom": 32,
+      "k60_c16_min_atom": 38,
+      "k63_nonlocal_c16_min_atom": 38,
+      "unbalanced_60_min_graph": 76,
+      "two_nonlocal_sides_min_graph": 76,
+      "local_atomicity_ceiling": 70,
+      "unbalanced_60_ceiling": 74
+    }
+  },
+  "part2a_deg6_cyclotomic": {
+    "orbits_by_ring": {
+      "Phi_7": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "Phi_9": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "Phi_14": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "Phi_18": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    "total_orbits": 18,
+    "universal_magnus": {
+      "Phi_7_(0,1)": {
+        "L": 16,
+        "end_A": [
+          -1,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "n_nonzero_A_diffs": 28,
+        "max_abs_du": 4,
+        "max_abs_dv": 3
+      },
+      "Phi_7_(1,2)": {
+        "L": 16,
+        "end_A": [
+          -1,
+          -3
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            -4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            -5
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            -2
+          ],
+          [
+            5,
+            -6
+          ]
+        ],
+        "n_nonzero_A_diffs": 47,
+        "max_abs_du": 6,
+        "max_abs_dv": 6
+      },
+      "Phi_7_(1,3)": {
+        "L": 16,
+        "end_A": [
+          4,
+          1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            -5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "n_nonzero_A_diffs": 45,
+        "max_abs_du": 5,
+        "max_abs_dv": 5
+      },
+      "Phi_9_(0,1)": {
+        "L": 16,
+        "end_A": [
+          4,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "n_nonzero_A_diffs": 32,
+        "max_abs_du": 5,
+        "max_abs_dv": 3
+      },
+      "Phi_9_(1,2)": {
+        "L": 16,
+        "end_A": [
+          -1,
+          1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            2,
+            -1
+          ],
+          [
+            4,
+            -2
+          ],
+          [
+            6,
+            -3
+          ]
+        ],
+        "n_nonzero_A_diffs": 43,
+        "max_abs_du": 7,
+        "max_abs_dv": 6
+      },
+      "Phi_9_(1,3)": {
+        "L": 16,
+        "end_A": [
+          1,
+          1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            0,
+            3
+          ]
+        ],
+        "ker_mixed": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            6,
+            -5
+          ]
+        ],
+        "n_nonzero_A_diffs": 46,
+        "max_abs_du": 6,
+        "max_abs_dv": 6
+      },
+      "Phi_14_(0,1)": {
+        "L": 16,
+        "end_A": [
+          1,
+          1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "n_nonzero_A_diffs": 24,
+        "max_abs_du": 5,
+        "max_abs_dv": 2
+      },
+      "Phi_14_(1,2)": {
+        "L": 16,
+        "end_A": [
+          -2,
+          1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            2,
+            -1
+          ]
+        ],
+        "n_nonzero_A_diffs": 31,
+        "max_abs_du": 4,
+        "max_abs_dv": 5
+      },
+      "Phi_14_(1,3)": {
+        "L": 16,
+        "end_A": [
+          1,
+          -3
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            -5
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            4,
+            -6
+          ]
+        ],
+        "n_nonzero_A_diffs": 34,
+        "max_abs_du": 5,
+        "max_abs_dv": 6
+      },
+      "Phi_14_(1,4)": {
+        "L": 16,
+        "end_A": [
+          1,
+          -1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            2,
+            -4
+          ],
+          [
+            4,
+            -1
+          ]
+        ],
+        "n_nonzero_A_diffs": 37,
+        "max_abs_du": 5,
+        "max_abs_dv": 5
+      },
+      "Phi_14_(1,7)": {
+        "L": 16,
+        "end_A": [
+          1,
+          4
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "ker_mixed": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "n_nonzero_A_diffs": 42,
+        "max_abs_du": 4,
+        "max_abs_dv": 6
+      },
+      "Phi_18_(0,1)": {
+        "L": 16,
+        "end_A": [
+          1,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        "n_nonzero_A_diffs": 31,
+        "max_abs_du": 7,
+        "max_abs_dv": 2
+      },
+      "Phi_18_(1,2)": {
+        "L": 16,
+        "end_A": [
+          -2,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            2,
+            -1
+          ],
+          [
+            4,
+            -2
+          ]
+        ],
+        "n_nonzero_A_diffs": 30,
+        "max_abs_du": 5,
+        "max_abs_dv": 4
+      },
+      "Phi_18_(1,3)": {
+        "L": 16,
+        "end_A": [
+          -1,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            0,
+            6
+          ],
+          [
+            3,
+            -1
+          ]
+        ],
+        "n_nonzero_A_diffs": 35,
+        "max_abs_du": 4,
+        "max_abs_dv": 6
+      },
+      "Phi_18_(1,4)": {
+        "L": 16,
+        "end_A": [
+          -1,
+          -1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            4,
+            -1
+          ]
+        ],
+        "n_nonzero_A_diffs": 28,
+        "max_abs_du": 5,
+        "max_abs_dv": 4
+      },
+      "Phi_18_(1,5)": {
+        "L": 16,
+        "end_A": [
+          0,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            2,
+            -4
+          ]
+        ],
+        "n_nonzero_A_diffs": 44,
+        "max_abs_du": 7,
+        "max_abs_dv": 5
+      },
+      "Phi_18_(1,6)": {
+        "L": 16,
+        "end_A": [
+          -3,
+          4
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            0,
+            3
+          ]
+        ],
+        "ker_mixed": [
+          [
+            0,
+            3
+          ],
+          [
+            6,
+            -4
+          ],
+          [
+            6,
+            -1
+          ]
+        ],
+        "n_nonzero_A_diffs": 57,
+        "max_abs_du": 6,
+        "max_abs_dv": 6
+      },
+      "Phi_18_(1,9)": {
+        "L": 16,
+        "end_A": [
+          0,
+          4
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "ker_mixed": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "n_nonzero_A_diffs": 51,
+        "max_abs_du": 5,
+        "max_abs_dv": 5
+      }
+    },
+    "confirmed_obstructions": [
+      "CE_Phi7_F2_C2xZ",
+      "CE_Phi9_F2_C2xZ",
+      "CE_Phi9_NonSplit_Order54_ord1"
+    ],
+    "char_controls": {
+      "F2_Phi7_(0,1)_C21xC21": {
+        "order_str": "2^12*441",
+        "ord_sigma_on_c": 7,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F7_Phi7_(1,2)_C21xC21": {
+        "order_str": "7^12*441",
+        "ord_sigma_on_c": 7,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F3_Phi9_(0,1)_C27xC27": {
+        "order_str": "3^12*729",
+        "ord_sigma_on_c": 9,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F5_Phi9_(1,3)_C27xC27": {
+        "order_str": "5^12*729",
+        "ord_sigma_on_c": 9,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F2_Phi14_(0,1)_C42xC42": {
+        "order_str": "2^12*1764",
+        "ord_sigma_on_c": 7,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F7_Phi14_(1,4)_C42xC42": {
+        "order_str": "7^12*1764",
+        "ord_sigma_on_c": 14,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F3_Phi18_(0,1)_C54xC54": {
+        "order_str": "3^12*2916",
+        "ord_sigma_on_c": 18,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F11_Phi18_(1,5)_C54xC54": {
+        "order_str": "11^12*2916",
+        "ord_sigma_on_c": 18,
+        "cycle": 32,
+        "ab_word": "01"
+      }
+    },
+    "nonsplit_controls": [
+      {
+        "name": "Z49_Phi7_(0,1)_C7xC7",
+        "order_str": "49^12*49",
+        "ord_g2": 49,
+        "base_N": 7,
+        "ord_sigma_on_c": 7,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      {
+        "name": "Z9_Phi9_(0,1)_C9xC9",
+        "order_str": "9^12*81",
+        "ord_g2": 27,
+        "base_N": 9,
+        "ord_sigma_on_c": 9,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      {
+        "name": "Z9_Phi9_(1,2)_C9xC9",
+        "order_str": "9^12*81",
+        "ord_g2": 27,
+        "base_N": 9,
+        "ord_sigma_on_c": 9,
+        "cycle": 32,
+        "ab_word": "01"
+      }
+    ]
+  },
+  "part2b_bezout_infinite": {
+    "U01_W1_summary": {
+      "end_A": [
+        5,
+        0
+      ],
+      "n_diffs": 29,
+      "box": [
+        6,
+        2
+      ]
+    },
+    "U01_W2_summary": {
+      "end_A": [
+        5,
+        0
+      ],
+      "n_diffs": 29,
+      "box": [
+        6,
+        2
+      ]
+    },
+    "bezout_unit_identities": [
+      {
+        "f": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "a": [
+          [
+            0,
+            -1
+          ]
+        ],
+        "b": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "f": [
+          [
+            0,
+            2
+          ]
+        ],
+        "a": [
+          [
+            -1,
+            -1
+          ]
+        ],
+        "b": [
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "f": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "a": [
+          [
+            0,
+            1
+          ]
+        ],
+        "b": [
+          [
+            0,
+            -1
+          ]
+        ]
+      }
+    ],
+    "UR_tp1_witnesses": {
+      "U_(1,-1)": {
+        "end_A": [
+          0,
+          -2
+        ],
+        "n_direct_diffs": 22,
+        "fallback_perm": "210",
+        "union_n_A_diffs": 41,
+        "union_max_abs_du": 6,
+        "union_max_abs_dv": 6
+      },
+      "U_(1,2)": {
+        "end_A": [
+          -1,
+          0
+        ],
+        "n_direct_diffs": 27,
+        "fallback_perm": "021",
+        "union_n_A_diffs": 45,
+        "union_max_abs_du": 7,
+        "union_max_abs_dv": 6
+      },
+      "U_(1,3)": {
+        "end_A": [
+          3,
+          -1
+        ],
+        "n_direct_diffs": 22,
+        "fallback_perm": "210",
+        "union_n_A_diffs": 36,
+        "union_max_abs_du": 6,
+        "union_max_abs_dv": 6
+      }
+    },
+    "controls": {
+      "Jordan_Unipotent_F2_C16": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Jordan_Unipotent_F3_C24": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Jordan_Unipotent_F5_C40": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Hyperbolic_Anosov_mod11_U01": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Hyperbolic_Anosov_mod13_U1m1": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Hyperbolic_Anosov_mod13_U12": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Hyperbolic_Anosov_mod17_U13": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Infinite_Anosov_Z_F13sq": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "Reducible_F3_plus_F5_W1": {
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "char3_sigma_m1_U_(1,-1)_perm210": {
+        "ur_tp1_collided": true,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "char3_sigma_m1_U_(1,2)_perm021": {
+        "ur_tp1_collided": true,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "char3_sigma_m1_U_(1,3)_perm210": {
+        "ur_tp1_collided": true,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "char2_jordan_unipotent_U_(1,-1)_perm210": {
+        "ur_tp1_collided": true,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "char2_jordan_unipotent_U_(1,2)_perm021": {
+        "ur_tp1_collided": true,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "char2_jordan_unipotent_U_(1,3)_perm210": {
+        "ur_tp1_collided": true,
+        "cycle": 32,
+        "ab_word": "01"
+      }
+    }
+  },
+  "part2c_simple500k_and_o2_controls": {
+    "cfsg_under_500k_total": 47,
+    "simple_500k_band_groups": 8,
+    "simple_500k_total_orbits": 2606486,
+    "simple_500k_total_gen_pairs": 919466060352,
+    "cumulative_simple_groups_under_500k": 47,
+    "cumulative_orbits": 4388905,
+    "cumulative_gen_pairs": 1136525231412,
+    "audited_500k_census": {
+      "PSL(2,79)": {
+        "order": 246480,
+        "n_classes": 42,
+        "base_len": 3,
+        "q_orbits": 243182,
+        "gen_pairs": 59939499360,
+        "theta_hist": [
+          0,
+          190,
+          467,
+          239594,
+          2931,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(2,64)": {
+        "order": 262080,
+        "n_classes": 65,
+        "base_len": 3,
+        "q_orbits": 257394,
+        "gen_pairs": 67457819520,
+        "theta_hist": [
+          0,
+          36,
+          319,
+          253217,
+          3822,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(2,81)": {
+        "order": 265680,
+        "n_classes": 43,
+        "base_len": 3,
+        "q_orbits": 261072,
+        "gen_pairs": 69361608960,
+        "theta_hist": [
+          0,
+          136,
+          390,
+          257231,
+          3315,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(2,83)": {
+        "order": 285852,
+        "n_classes": 44,
+        "base_len": 3,
+        "q_orbits": 282320,
+        "gen_pairs": 80701736640,
+        "theta_hist": [
+          0,
+          106,
+          556,
+          278709,
+          2947,
+          2
+        ],
+        "missed": 0
+      },
+      "PSL(2,89)": {
+        "order": 352440,
+        "n_classes": 47,
+        "base_len": 3,
+        "q_orbits": 348292,
+        "gen_pairs": 122752032480,
+        "theta_hist": [
+          0,
+          229,
+          383,
+          343579,
+          4101,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(3,5)": {
+        "order": 372000,
+        "n_classes": 30,
+        "base_len": 4,
+        "q_orbits": 350174,
+        "gen_pairs": 130264728000,
+        "theta_hist": [
+          0,
+          277,
+          269,
+          348300,
+          1328,
+          0
+        ],
+        "missed": 0
+      },
+      "M_22": {
+        "order": 443520,
+        "n_classes": 12,
+        "base_len": 5,
+        "q_orbits": 412588,
+        "gen_pairs": 182991029760,
+        "theta_hist": [
+          0,
+          124,
+          217,
+          411180,
+          1067,
+          0
+        ],
+        "missed": 0
+      },
+      "PSL(2,97)": {
+        "order": 456288,
+        "n_classes": 51,
+        "base_len": 3,
+        "q_orbits": 451464,
+        "gen_pairs": 205997605632,
+        "theta_hist": [
+          0,
+          214,
+          699,
+          444760,
+          5781,
+          10
+        ],
+        "missed": 0
+      }
+    },
+    "physical_o2_1_controls": {
+      "F_5^3 |> PSL(3,5)": {
+        "order_digits": 8,
+        "order_str": "46500000",
+        "q_order_verified": 372000,
+        "theta_len": 16,
+        "ab_word": "01",
+        "cycle_length": 32
+      },
+      "F_3^22 |> M_22": {
+        "order_digits": 17,
+        "order_str": "13918127557783680",
+        "q_order_verified": 443520,
+        "theta_len": 16,
+        "ab_word": "01012102",
+        "cycle_length": 128
+      },
+      "F_3^65 |> PSL(2,64)": {
+        "order_digits": 37,
+        "order_str": "3^65*262080",
+        "q_order_verified": 262080,
+        "theta_len": 16,
+        "ab_word": "01012102",
+        "cycle_length": 128
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{Exact $6$-Attachment Bipartite Bounds, Local Atomicity of Cyclic $6$-Edge Cuts ($|V(G)| \le 70, 74$), Complete Degree-$6$ Cyclotomics, Infinite All-Order B\'ezout-Unit Metabelian Theorems, and Exhaustion of Finite Simple Groups $|Q| < 500{,}000$}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We advance both the structural minimal-counterexample frontier and the group-theoretic Haar-graph frontier for the Erd\H{o}s--Gy\'arf\'as conjecture. First, for cyclic $6$-edge cuts $F = \partial(U)$ in bridgeless cyclically-$6$-edge-connected $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graphs, we establish connectedness of $A = G[U]$, $d_F(x) \le 1$, the cut-degree dichotomy $\{k_0, k_1\} \in \{\{0, 6\}, \{3, 3\}\}$, and dual transfer $k_0(\bar{A}) = k_1(A)$, classifying all $52$ ($41$ $C_4$-free) $\{0,6\}$ and $37$ $\{3,3\}$ port topologies with $78/78$ point-graph $C_8(A)$ identities. Exhaustive OpenMP/MRV search (\texttt{atom\_p14\_engine.c}) yields exact sharp $\{C_4, C_8\}$-free non-local bounds $|V(A)| = 34$ (\texttt{k60\_topo19} $\cong B(19;\{0,1,8\})-K_{1,3}$) and $|V(A)| = 32$ (\texttt{k63\_topo36} $\cong B(19;\{0,1,8\})-C_6$, outside $C_6$ and $\Theta(3,3,3)$), and eliminates $\{C_4, C_8, C_{16}\}$-free non-local atoms through $36$ vertices ($2.099\text{B}$ nodes for $\{0,6\}$, $8.353\text{B}$ nodes for $\{3,3\}$), forcing $|V(A)| \ge 38$. Thus zero unbalanced $\{0,6\}$ cuts exist for $|V(G)| \le 74$ ($|V(G)| \ge 76$), and by Paper~XIII ($\lambda_c = g = 6$ for $|V(G)| \le 70$), every cyclic $6$-edge cut when $|V(G)| \le 70$ has at least one side isomorphic to $C_6$ or $\Theta(3,3,3)$. Second, we close all $18/18$ orbits of $\Phi_7, \Phi_9, \Phi_{14}, \Phi_{18}$ (completing all $13$ cyclotomic polynomials / $8$ rings with $\varphi(m) \le 6$, separating faithful-period vs.\ arbitrary-period boxes), and prove unconditional all-order B\'ezout-unit theorems over $\mathbb{Z}[t,t^{-1}]$ in $U_{(0,1)}$ (outside $|du|\le 6,|dv|\le 2$) and $U_{(1,-1)}, U_{(1,2)}, U_{(1,3)}$ with $S_3$-relabeled \texttt{W2} fallbacks (inside $|du|\le 7,|dv|\le 6$). Third, Meet-in-the-Middle engine \texttt{simple\_p14\_engine.c} exhausts all $8/8$ simple groups $200{,}000 \le |Q| < 500{,}000$ across $2{,}606{,}486$ orbits ($919{,}466{,}060{,}352$ pairs, $0$ missed), completing all $47/47$ finite simple groups $|Q| < 500{,}000$ ($4{,}388{,}905$ orbits, $1{,}136{,}525{,}231{,}412$ pairs).
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[Local Atomicity of Cyclic $6$-Edge Cuts on $|V(G)| \le 70, 74$]
+Let $G$ be a bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graph. Any cyclic $6$-edge cut $F = \partial(U)$ under $\lambda_c(G) \ge 6$ has connected sides, $d_F \le 1$, $\{k_0, k_1\} \in \{\{0, 6\}, \{3, 3\}\}$, and $k_0(\bar{A}) = k_1(A)$. Exhaustive search gives $\{C_4,C_8,C_{16}\}$-free non-local \texttt{sols = 0} through $36$ vertices ($2{,}099{,}365{,}013$ nodes for $\{0,6\}$ at $n=17$; $8{,}352{,}896{,}408$ nodes for $\{3,3\}$ at $n=18$), forcing $|V(A)| \ge 38$. Hence zero unbalanced $\{0,6\}$ cuts occur for $|V(G)| \le 74$, and combining with Paper~XIII every cyclic $6$-edge cut for $|V(G)| \le 70$ has a $C_6$ ($6$v) or $\Theta(3,3,3)$ ($8$v) side.
+\end{theorem}
+
+\begin{theorem}[Degree-$6$ Cyclotomics, All-Order $\mathbb{Z}[t,t^{-1}]$ B\'ezout-Unit Theorems, and Simple Groups $|Q| < 500{,}000$]
+All $18/18$ orbits of $U_{\Phi_m,2}$ ($m \in \{7,9,14,18\}$) have \texttt{comm\_norms = [1]} at $L=16$, closing all $\varphi(m) \le 6$ cyclotomics (outside sparse $\mathcal{B}$ when $\mathrm{ord}(\sigma|_{\langle c \rangle}) = m$ and unconditionally outside the finite difference box $\le 7 \times 6$). Over $\mathbb{Z}[t,t^{-1}]$, witnesses \texttt{W1} ($\mathcal{D}_1 = \{t+1,2,t+3\}$) and \texttt{W2} ($\mathcal{D}_2 = \{t+2\}$) resolve every non-abelian $(0,1)$-metabelian extension avoiding $|du| \le 6, |dv| \le 2$ into a $32$-cycle, while \texttt{UR\_TP1\_WITNESSES} + $S_3$-permuted \texttt{W2} resolve $(1,-1), (1,2), (1,3)$ avoiding $|du| \le 7, |dv| \le 6$. Finally, \texttt{simple\_p14\_engine.c} exhausts all $8$ simple groups $200{,}000 \le |Q| < 500{,}000$ ($2{,}606{,}486$ orbits, $919{,}466{,}060{,}352$ pairs, $0$ missed), finishing all $47/47$ simple groups $|Q| < 500{,}000$ ($4{,}388{,}905$ orbits, $1{,}136{,}525{,}231{,}412$ pairs) plus $\mathbb{F}_5^3 \rtimes \mathrm{PSL}_3(5)$, $\mathbb{F}_3^{22} \rtimes M_{22}$, and $\mathbb{F}_3^{65} \rtimes \mathrm{PSL}_2(64)$.
+\end{theorem}
+
+\end{document}
