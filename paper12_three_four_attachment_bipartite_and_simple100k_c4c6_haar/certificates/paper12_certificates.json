@@ -1,0 +1,551 @@
+{
+  "paper": "Paper XII: Exact Sharp 3-Attachment & 4-Attachment Bipartite Cubic Atom Bounds (|V(G)| >= 74, 72, 86, 80), Generic Universal Cyclotomic U_{Phi_4,2} & U_{Phi_6,2} Lifting, and Exhaustion of All 31/31 Finite Simple Groups |Q| < 100,000",
+  "status": "PASS",
+  "part1_3att_4att_bipartite_bounds": {
+    "k3_port_topos": 5,
+    "k4_cut_pairs": [
+      [
+        2,
+        2
+      ]
+    ],
+    "k4_port_topos": 9,
+    "c8_identity_checks": 9,
+    "sharp_c_witnesses": {
+      "3att_37v_3K2": {
+        "order": 37,
+        "v0": 18,
+        "v1": 19,
+        "c4": 0,
+        "c8": 0,
+        "has_c16": true
+      },
+      "4att_36v_topo8": {
+        "order": 36,
+        "v0": 18,
+        "v1": 18,
+        "c4": 0,
+        "c8": 0,
+        "has_c16": true
+      }
+    },
+    "circulant_witnesses": {
+      "b19_minus_v": {
+        "order": 37,
+        "v0": 18,
+        "v1": 19,
+        "c4": 0,
+        "c8": 0,
+        "has_c16": true
+      },
+      "b19_minus_k2": {
+        "order": 36,
+        "v0": 18,
+        "v1": 18,
+        "c4": 0,
+        "c8": 0,
+        "has_c16": true
+      }
+    },
+    "audited_c99_census": {
+      "c4c8_3att_n17": {
+        "order": 35,
+        "sols": 0,
+        "nodes": 1316630
+      },
+      "c4c8_3att_n18": {
+        "order": 37,
+        "sols": 1,
+        "nodes": 877731,
+        "hits": [
+          "3K2"
+        ]
+      },
+      "c4c8_4att_n17": {
+        "order": 34,
+        "sols": 0,
+        "nodes": 7698240
+      },
+      "c4c8_4att_n18": {
+        "order": 36,
+        "sols": 1,
+        "nodes": 10574713,
+        "hits": [
+          "topo8_2K2_33"
+        ]
+      },
+      "c16_3att_n18": {
+        "order": 37,
+        "sols": 0,
+        "nodes": 7032844
+      },
+      "c16_3att_n19": {
+        "order": 39,
+        "sols": 0,
+        "nodes": 45539212
+      },
+      "c16_3att_n20": {
+        "order": 41,
+        "sols": 0,
+        "nodes": 361306117
+      },
+      "c16_4att_n18": {
+        "order": 36,
+        "sols": 0,
+        "nodes": 42657159
+      },
+      "c16_4att_n19": {
+        "order": 38,
+        "sols": 0,
+        "nodes": 287804744
+      }
+    },
+    "order_bounds": {
+      "3att_c4c8_free_sharp_atom": 37,
+      "3att_c4c8_free_graph": 74,
+      "4att_c4c8_free_sharp_atom": 36,
+      "4att_c4c8_free_graph": 72,
+      "3att_c4c8c16_free_min_atom": 43,
+      "3att_c4c8c16_free_graph": 86,
+      "4att_c4c8c16_free_min_atom": 40,
+      "4att_c4c8c16_free_graph": 80,
+      "bridgeless_c32_requires_c5ec_up_to_vertices": 70
+    }
+  },
+  "part2_c4_c6_v4_and_simple100k": {
+    "c4_orbits": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "c6_orbits": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "universal_magnus": {
+      "C4_01": {
+        "L": 8,
+        "end_A": [
+          0,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [],
+        "ker_mixed": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "C4_12": {
+        "L": 8,
+        "end_A": [
+          0,
+          0
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            0,
+            2
+          ]
+        ],
+        "ker_mixed": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "C6_01": {
+        "L": 16,
+        "end_A": [
+          -2,
+          5
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            -6
+          ]
+        ],
+        "ker_mixed": [
+          [
+            1,
+            -6
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            -6
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            -6
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "C6_12": {
+        "L": 16,
+        "end_A": [
+          2,
+          -1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            2,
+            -1
+          ]
+        ],
+        "ker_mixed": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            -4
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            4,
+            -5
+          ],
+          [
+            4,
+            -2
+          ],
+          [
+            6,
+            -6
+          ]
+        ]
+      },
+      "C6_13": {
+        "L": 16,
+        "end_A": [
+          -2,
+          1
+        ],
+        "comm_norms": [
+          1
+        ],
+        "ker_pure": [
+          [
+            3,
+            -1
+          ]
+        ],
+        "ker_mixed": [
+          [
+            3,
+            -1
+          ],
+          [
+            6,
+            -2
+          ]
+        ]
+      }
+    },
+    "split_torsionfree_boundary_realizations": {
+      "C4_01_Z": 8,
+      "C4_01_C4": 8,
+      "C4_01_C2xZ": 8,
+      "C4_01_C3xZ": 8,
+      "C4_01_C2xC4": 8,
+      "C4_01_C3xC4": 8,
+      "C4_12_ZxC2": 16,
+      "C4_12_C4xC2": 16,
+      "C4_12_2a1_a2": 16,
+      "C4_12_2a1_3a2_Z": 16,
+      "C4_12_2a1_3a2_C4": 16,
+      "C4_12_a2_2a1": 8,
+      "C4_12_a2_-2a1": 8,
+      "C6_01_C6": 16,
+      "C6_12_C6": 16,
+      "C6_13_C6": 16
+    },
+    "finite_char_ker_mixed_obstructions_confirmed": [
+      "CE1_F2_i_C2xZ",
+      "CE2_F5_C3xZ"
+    ],
+    "char_controls": {
+      "F2_i_C4xC4_orb01": {
+        "order": 256,
+        "cycle": 16,
+        "ab_word": "01"
+      },
+      "F2_i_C4xC4_orb12": {
+        "order": 256,
+        "cycle": 16,
+        "ab_word": "01"
+      },
+      "F2_z6_C12xC12_orb01": {
+        "order": 2304,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F2_z6_C12xC12_orb12": {
+        "order": 2304,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F2_z6_C12xC12_orb13": {
+        "order": 2304,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F3_z6_C12xC12_orb01": {
+        "order": 11664,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F3_z6_C12xC12_orb12": {
+        "order": 11664,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F3_z6_C12xC12_orb13": {
+        "order": 11664,
+        "cycle": 32,
+        "ab_word": "01"
+      },
+      "F5_i_C4xC4_orb01": {
+        "order": 10000,
+        "cycle": 16,
+        "ab_word": "01"
+      },
+      "F5_i_C4xC4_orb12": {
+        "order": 10000,
+        "cycle": 16,
+        "ab_word": "01"
+      }
+    },
+    "nonsplit_z4_i_controls": {
+      "Z4_i_nonsplit_01": {
+        "order": 4096,
+        "g2_order": 8,
+        "cycle": 16,
+        "ab_word": "01"
+      },
+      "Z4_i_nonsplit_12": {
+        "order": 4096,
+        "g2_order": 8,
+        "cycle": 16,
+        "ab_word": "01"
+      }
+    },
+    "v4_nonsemisimple_2group": {
+      "F2_V4_Theta8": {
+        "order": 1024,
+        "cycle": 16,
+        "ab_word": "01"
+      },
+      "F2_V4_Theta16": {
+        "order": 1024,
+        "cycle": 32,
+        "ab_word": "01"
+      }
+    },
+    "physical_O2_1_controls": {
+      "F_3^12 |> M_12": {
+        "order_digits": 11,
+        "order_exact": "50508152640",
+        "cycle": 128,
+        "ab_word": "01012102"
+      },
+      "F_3^65 |> PSU(3,4)": {
+        "order_digits": 36,
+        "order_exact": "642785611158758337127949349513403200",
+        "cycle": 128,
+        "ab_word": "01012102"
+      },
+      "F_5^42 |> PSL(2,41)": {
+        "order_digits": 34,
+        "order_exact": "7830749382264912128448486328125000",
+        "cycle": 256,
+        "ab_word": "0101012010201212"
+      }
+    },
+    "simple_100k_total_orbits": 391204,
+    "simple_100k_total_gen_pairs": 25259205672,
+    "simple_100k_groups": {
+      "PSL(2,41)": {
+        "order": 34440,
+        "classes": 23,
+        "is_simple": true,
+        "q_orbits": 33460,
+        "gen_pairs": 1152362400,
+        "theta_4_8_16_32_64": [
+          0,
+          502,
+          29191,
+          3702,
+          65
+        ],
+        "missed": 0
+      },
+      "PSL(2,43)": {
+        "order": 39732,
+        "classes": 24,
+        "is_simple": true,
+        "q_orbits": 38760,
+        "gen_pairs": 1540012320,
+        "theta_4_8_16_32_64": [
+          0,
+          231,
+          32075,
+          6384,
+          70
+        ],
+        "missed": 0
+      },
+      "PSL(2,47)": {
+        "order": 51888,
+        "classes": 26,
+        "is_simple": true,
+        "q_orbits": 50714,
+        "gen_pairs": 2631448032,
+        "theta_4_8_16_32_64": [
+          0,
+          425,
+          34639,
+          15569,
+          81
+        ],
+        "missed": 0
+      },
+      "PSL(2,49)": {
+        "order": 58800,
+        "classes": 27,
+        "is_simple": true,
+        "q_orbits": 56924,
+        "gen_pairs": 3347131200,
+        "theta_4_8_16_32_64": [
+          0,
+          304,
+          36228,
+          20280,
+          112
+        ],
+        "missed": 0
+      },
+      "PSU(3,4)": {
+        "order": 62400,
+        "classes": 22,
+        "is_simple": true,
+        "q_orbits": 61068,
+        "gen_pairs": 3810643200,
+        "theta_4_8_16_32_64": [
+          0,
+          351,
+          35335,
+          25381,
+          1
+        ],
+        "missed": 0
+      },
+      "PSL(2,53)": {
+        "order": 74412,
+        "classes": 29,
+        "is_simple": true,
+        "q_orbits": 72950,
+        "gen_pairs": 5428355400,
+        "theta_4_8_16_32_64": [
+          0,
+          132,
+          35966,
+          36772,
+          80
+        ],
+        "missed": 0
+      },
+      "M_12": {
+        "order": 95040,
+        "classes": 15,
+        "is_simple": true,
+        "q_orbits": 77328,
+        "gen_pairs": 7349253120,
+        "theta_4_8_16_32_64": [
+          0,
+          269,
+          30281,
+          46778,
+          0
+        ],
+        "missed": 0
+      }
+    },
+    "cumulative_simple_groups_under_100k": {
+      "count": 31,
+      "total_orbits": 608787,
+      "total_gen_pairs": 29686902060,
+      "total_missed": 0
+    }
+  }
+}

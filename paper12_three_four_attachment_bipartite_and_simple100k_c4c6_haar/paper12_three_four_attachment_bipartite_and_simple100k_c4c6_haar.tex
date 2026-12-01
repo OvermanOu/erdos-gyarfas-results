@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{Exact Sharp $3$-Attachment and $4$-Attachment Bipartite Cubic Atom Bounds ($|V(G)| \ge 74, 72, 86, 80$), Generic Cyclotomic $U_{\Phi_4,2}$/$U_{\Phi_6,2}$ Lifting, and Exhaustion of Finite Simple Groups $|Q| < 100{,}000$}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We advance both the structural minimal-counterexample frontier and the group-theoretic Haar-graph frontier for the Erd\H{o}s--Gy\'arf\'as $2^k$-cycle conjecture. Using an OpenMP/MRV bipartite hypergraph solver with contiguous-prefix symmetry breaking (\texttt{atom\_p12\_engine.c}, parity-checked against unsymmetrized search), we establish the exact sharp minimum orders of $\{C_4, C_8\}$-free $3$-attachment ($5$ port topologies) and cyclically-$4$-edge-connected minimal $4$-attachment ($k_0 = k_1 = 2$, $9$ port topologies; $C_8(A) = C_4(Q(A)) - \sum_{e \in E_T(A)}(\lambda_Q(e) - 1)$) bipartite cubic atoms: $|V(A)| = 37$ (\texttt{3K2} only, $B(19;\{0,1,8\}) - v$) and $|V(A)| = 36$ (\texttt{topo8\_2K2\_33} only, $B(19;\{0,1,8\}) - K_2$), forcing $|V(G)| \ge 74$ and $|V(G)| \ge 72$. For $\{C_4, C_8, C_{16}\}$-free atoms, exhaustion through $n = 20$ ($41$v, $3$-attachment, $361.3$M nodes) and $n = 19$ ($38$v, $4$-attachment, $287.8$M nodes) proves $|V(G)| \ge 86$ and $|V(G)| \ge 80$; with Paper~XI, every bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graph on $\le 70$ vertices is cyclically $5$-edge-connected. On the algebraic axis, we prove generic norm-$1$ cyclotomic lifting for $U_{\Phi_4,2} = \mathbb{Z}[i]^2 \rtimes_i \mathbb{Z}^2$ and $U_{\Phi_6,2} = \mathbb{Z}[\zeta_6]^2 \rtimes_{\zeta_6} \mathbb{Z}^2$ outside explicit finite obstruction sets $\mathcal{B} = \mathrm{ker\_pure} \cup \mathrm{ker\_mixed}$ (with verified finite-characteristic counterexamples and non-split $2$-cocycle / char-$2,3,5$ / $2$-group $V_4$ controls). Finally, \texttt{simple\_p12\_engine.c} proves normal-closure simplicity and exhausts all $7$ finite simple groups $33{,}000 \le |Q| < 100{,}000$---including $\mathrm{PSU}_3(4)$ and sporadic $M_{12}$---across $391{,}204$ $Q$-orbits ($25{,}259{,}205{,}672$ pairs) with $0$ missed orbits, completing all $31/31$ finite simple groups $|Q| < 100{,}000$.
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[Sharp $\{C_4, C_8\}$-Free $3$- and $4$-Attachment Bipartite Bounds]
+For $k=3$, exhaustion of all $5$ port topologies yields \texttt{sols = 0} for $n \le 17$ ($|V(A)| \le 35$) and unique \texttt{3K2} existence at $n = 18$ ($|V(A)| = 37$), forcing $|V(G)| \ge 74 > 66$. For cyclically-$4$-edge-connected minimal $k=4$, cubic cut parity forces $k_0 = k_1 = 2$ and $9$ canonical topologies; exhaustion yields \texttt{sols = 0} for $n \le 17$ ($|V(A)| \le 34$) and unique \texttt{topo8\_2K2\_33} existence at $n = 18$ ($|V(A)| = 36$), forcing $|V(G)| \ge 72 > 66$.
+\end{theorem}
+
+\begin{theorem}[$\{C_4, C_8, C_{16}\}$-Free Frontier and Cyclic $5$-Connectivity]
+Exact C99/OpenMP exhaustion yields \texttt{sols = 0} for $3$-attachment atoms through $n = 20$ ($41$v) and $4$-attachment atoms through $n = 19$ ($38$v), forcing $|V(G)| \ge 86$ and $|V(G)| \ge 80$. Combined with Paper~XI's $2$-attachment bound $|V(G)| \ge 72$, every bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graph on $\le 70$ vertices is cyclically $5$-edge-connected.
+\end{theorem}
+
+\begin{theorem}[Generic Cyclotomic Lifting and All Simple Groups $|Q| < 100{,}000$]
+Outside the explicit finite obstruction sets $\mathcal{B} = \mathrm{ker\_pure} \cup \mathrm{ker\_mixed}$ (whose inclusion of $\mathrm{ker\_mixed}$ is certified by finite-characteristic collisions \texttt{CE1}, \texttt{CE2}), all $2$ orbits of $U_{\Phi_4,2}$ and $3$ orbits of $U_{\Phi_6,2}$ lift universally via norm-$1$ commutator units. Across all $7$ simple groups $33{,}000 \le |Q| < 100{,}000$ ($391{,}204$ orbits, $25{,}259{,}205{,}672$ pairs), \texttt{simple\_p12\_engine.c} achieves \texttt{total\_missed = 0}, completing all $31/31$ finite simple groups $|Q| < 100{,}000$.
+\end{theorem}
+
+\end{document}

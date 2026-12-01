@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Erdos-Gyarfas Results: 3-Attachment C8>=62 & Bipartite C32>=72/80 Bounds, Universal V4/C3 Lifting, Simple |Q|<34,440 Exhaustion & Inversion-Metabelian"
+title: "Erdos-Gyarfas Results: Sharp 3/4-Attachment Bipartite Bounds >=74,72,86,80, Generic U_{Phi4,2}/U_{Phi6,2} & Simple |Q|<100,000 Exhaustion"
 message: "If you use these proofs, software verifiers, or certificates in your research, please cite them as below."
 type: software
 authors:
@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/OvermanOu/erdos-gyarfas-results"
 url: "https://github.com/OvermanOu/erdos-gyarfas-results"
 license: "MIT"
-version: "8.0.0"
-date-released: "2026-11-30"
+version: "9.0.0"
+date-released: "2026-12-01"
 keywords:
   - "Erdos-Gyarfas conjecture"
   - "power-of-two cycles"
