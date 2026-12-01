@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{Exact Sharp $5$-Attachment Bipartite Bounds ($|V(G)| \ge 70, 78$), the Cyclic $6$-Edge-Connectivity Ceiling ($\lambda_c = g = 6$ for $|V(G)| \le 70$), Complete Degree-$4$ Cyclotomic Lifting, and Exhaustion of Finite Simple Groups $|Q| < 200{,}000$}}
+\author{OvermanOu (\texttt{ad110158@gmail.com})}
+\date{December 1, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We advance both the structural minimal-counterexample frontier and the group-theoretic Haar-graph frontier for the Erd\H{o}s--Gy\'arf\'as $2^k$-cycle conjecture. First, for cyclically-$5$-edge-connected minimal $5$-attachment bipartite cubic atoms ($k_0 = 1, k_1 = 4$, $32$ canonical port topologies of which $30$ are $C_4$-free, obeying $C_8(A) = C_4(Q(A)) - \sum_{e \in E_T(A)} (\lambda_Q(e) - 1)$), OpenMP/MRV hypergraph exhaustion (\texttt{atom\_p13\_engine.c}) proves the exact sharp $\{C_4, C_8\}$-free minimum order $|V(A)| = 35$ (\texttt{sols = 0} for $n \in \{5..16\}$, unique \texttt{topo28\_d0\_0} at $n = 17$ realized by $B(19;\{0,1,8\}) - P_3$, forcing $|V(G)| \ge 70$) and eliminates $\{C_4, C_8, C_{16}\}$-free atoms through $n = 18$ ($37$v, $1{,}430{,}028{,}110$ nodes), forcing $|V(G)| \ge 78 > 70$. Together with Papers~X--XII and first-principles LCF verification of all three pairwise non-isomorphic $70$-vertex $(3,10)$-cages (Balaban, Harries, Harries--Wong; $|\mathrm{Aut}| \in \{80, 120, 24\}$, each containing $C_{16}$), every bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graph on $\le 70$ vertices satisfies $g(G) = \lambda_c(G) = 6$. Second, we prove generic universal norm-$1$ lifting across all $16/16$ orbits of $U_{\Phi_m,2}$ for $m \in \{5, 8, 10, 12\}$ outside $\mathcal{B} = \mathrm{ker\_pure} \cup \mathrm{ker\_mixed}$ (completing all cyclotomic rings of degree $\varphi(m) \le 4$, verified with char-$2,3,5,7,11$ controls, genuine non-split $(\mathbb{Z}/25\mathbb{Z})[\zeta_5]^2$ and $(\mathbb{Z}/4\mathbb{Z})[\zeta_8]^2$ extensions, and \texttt{ker\_mixed} counterexamples). Third, \texttt{simple\_p13\_engine.c} exhausts all $8$ finite simple groups $100{,}000 \le |Q| < 200{,}000$---including $\mathrm{PSU}_3(5)$ and sporadic $J_1$ on $266$ cosets---across $1{,}173{,}632$ $Q$-orbits ($187{,}372{,}269{,}000$ pairs) with $0$ missed orbits, completing all $39/39$ finite simple groups $|Q| < 200{,}000$.
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[Sharp $5$-Attachment Bipartite Bounds ($|V(G)| \ge 70, 78$) and Cyclic $6$-Connectivity Ceiling]
+No vertex of a cyclically-$5$-edge-connected minimal $5$-attachment bipartite cubic atom $A$ lies on $\ge 2$ cut edges, forcing $\{k_0, k_1\} = \{1, 4\}$ and $30$ $C_4$-free canonical port topologies. Exhaustive C99/OpenMP search gives \texttt{sols = 0} for $n \in \{5..16\}$ and unique existence at $n = 17$ via \texttt{topo28\_d0\_0} ($|V(A)| = 35$, $B(19;\{0,1,8\}) - P_3$, forcing $|V(G)| \ge 70$), while $\{C_4, C_8, C_{16}\}$-free exhaustion gives \texttt{sols = 0} at $n = 17, 18$ ($|V(A)| = 37$, $1.43$B nodes), proving $|V(G)| \ge 78 > 70$. With Papers~XI--XII and LCF $C_{16}$-containment across Balaban, Harries, and Harries--Wong ($|\mathrm{Aut}| \in \{80, 120, 24\}$, pairwise non-isomorphic), every bridgeless $\{C_4, C_8, C_{16}, C_{32}\}$-free bipartite cubic graph with $|V(G)| \le 70$ satisfies $g(G) = \lambda_c(G) = 6$.
+\end{theorem}
+
+\begin{theorem}[Degree-$4$ Cyclotomic Closure ($\Phi_5, \Phi_8, \Phi_{10}, \Phi_{12}$) and All Simple Groups $|Q| < 200{,}000$]
+All $16/16$ canonical orbits of $U_{\Phi_m, 2}$ ($m \in \{5, 8, 10, 12\}$) lift via norm-$1$ commutator units to explicit simple $32$-cycles outside $\mathcal{B} = \mathrm{ker\_pure} \cup \mathrm{ker\_mixed}$, closing all cyclotomic rings with $\varphi(m) \le 4$. Finally, \texttt{simple\_p13\_engine.c} exhausts all $8$ simple groups $100{,}000 \le |Q| < 200{,}000$ ($1{,}173{,}632$ orbits, $187{,}372{,}269{,}000$ pairs, \texttt{total\_missed = 0}), finishing all $39/39$ finite simple groups $|Q| < 200{,}000$ ($1{,}782{,}419$ orbits, $217{,}059{,}171{,}060$ pairs) alongside full-order BFS lifts $\mathbb{F}_{11}^7 \rtimes J_1$ ($256$-cycle), $\mathbb{F}_3^9 \rtimes A_9$ ($128$-cycle), and $\mathbb{F}_3^{126} \rtimes \mathrm{PSU}_3(5)$ ($128$-cycle).
+\end{theorem}
+
+\end{document}
